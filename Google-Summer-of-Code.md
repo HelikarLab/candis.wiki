@@ -13,13 +13,13 @@
   Achilles Rasquinha
 </div>
 
-##### Table of Contents
+#### Table of Contents
 * [Overview]()
 * [Work this Summer]()
 * [Future Work]()
 * [Acknowledgements]()
 
-##### Overview
+#### Overview
 ---
 <p align="justify">
 <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover</a> is a complete end-to-end Machine Learning Pipeline <em>(from Data Preprocessing to Model Deployment)</em> dedicated for DNA Microarray data analysis and modelling. The toolkit includes an <a href="https://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html">AffyMetrix CEL</a> file to <a href="http://www.cs.waikato.ac.nz/ml/weka/arff.html">ARFF</a> convertor, predefined <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Search</a> and <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Evaluator</a> algorithm combinations for Feature Selection and support for the <a href="https://slurm.schedmd.com">SLURM Workload Manager</a>. While the entire pipeline has been primarily written in Perl, its dependencies included languages like R, Java and a bit of Bash. This made the overall pipeline quite heavy in terms of its dependencies thereby making it difficult to have it deployed on machines, especially Windows-based.
@@ -29,9 +29,9 @@
 The primary requirement for this summer was to have a neat Graphical User Interface built on top of CancerDiscover. Unlike many GSoC Projects which includes major contributions to existent code bases, GSoC '17 opened way for a new neatly rewritten OSS project - <a href="https://github.com/achillesrasquinha/candis">candis</a> (a portmanteau of the words <em>cancer</em> and <em>discover</em>), as a major extension and upgrade to the existent pipeline. 
 </p>
 
-##### Work this Summer
+#### Work this Summer
 ---
-###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
+##### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
 <p align="justify">
 During the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover's ARFF parser was as of now incapable of doing this). This limited the degree of freedom for users of the pipeline to build better prediction models which could acquire a better understanding of the data to be passed through the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets of any number of dimensions/features (<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
 </p>
@@ -51,7 +51,7 @@ In short, we were able to transform from this:
   <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" height="512"/>
 </div>
 
-###### First Phase *(30th May 2017 - 30th June 2017)*
+##### First Phase *(30th May 2017 - 30th June 2017)*
 
 > *"Behind the Curtains"*
 
