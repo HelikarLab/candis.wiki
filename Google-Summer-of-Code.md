@@ -16,7 +16,7 @@
 
 ##### Overview
 ---
-[CancerDiscover](github.com/HelikarLab/CancerDiscover) is a complete end-to-end Machine Learning Pipeline *(from Data Preprocessing to Model Deployment)* dedicated for DNA Microarray data analysis and modelling. The toolkit includes an [AffyMetrix CEL](https://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html) file to [ARFF](http://www.cs.waikato.ac.nz/ml/weka/arff.html) convertor, predefined [Search] and [Evaluator] algorithms for Feature Selection and support for the [SLURM Workload Manager](https://slurm.schedmd.com).
+[CancerDiscover](github.com/HelikarLab/CancerDiscover) is a complete end-to-end Machine Learning Pipeline *(from Data Preprocessing to Model Deployment)* dedicated for DNA Microarray data analysis and modelling. The toolkit includes an [AffyMetrix CEL](https://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html) file to [ARFF](http://www.cs.waikato.ac.nz/ml/weka/arff.html) convertor, predefined [Search](http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html) and [Evaluator](http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html) algorithms for Feature Selection and support for the [SLURM Workload Manager](https://slurm.schedmd.com). While the entire pipeline has been primarily written in Perl, its dependencies included languages like R, Java and a bit of Bash.
 
 ##### Work this Summer
 ---
