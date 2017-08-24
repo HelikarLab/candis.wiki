@@ -70,3 +70,5 @@ The primary goal of such IO handlers were to work flexibly with the RIA as well 
 R down, Perl/Bash to go.
 
 > Draw the Curtains
+<p align="justify">
+Manipulating CDATA files on the RIA required a rich Excel-like editor widget included. I had two React components, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileEditor.jsx"><code>FileEditor</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/DataEditor.jsx"><code>DataEditor</code></a> implemented wrapped around a multi-purpose <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/Modal.jsx"><code>Modal</code></a> component.
