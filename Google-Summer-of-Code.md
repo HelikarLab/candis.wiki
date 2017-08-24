@@ -17,7 +17,5 @@
 ---
 
 ###### Community Bonding Phase
-<div align="right">
-  5th May 2017 - 30th May 2017
-</div>
+###### 5th May 2017 - 30th May 2017
 
