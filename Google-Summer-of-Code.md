@@ -50,5 +50,5 @@ Another concern raised during the phase was to have a Rich Internet Application 
 | [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | `.cpipe` | Configuring, Initiating, Manipulating and Running the ML Pipeline.
 
 <p align="justify">
-The primary goal of such IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A <code>candis.CData</code> object instance acts as a wrapper around the input data set file that caters especially to Genome Data Files (in this case, AffyMetrix CEL files). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression sets.
+The primary goal of such IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A <code>candis.CData</code> object instance acts as a wrapper around the input data set file that caters to Genome Data Files (in this case, AffyMetrix CEL files) (<em>NOTE: Extending this to other file formats are open for contribution</em>). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression sets.
 </p>
