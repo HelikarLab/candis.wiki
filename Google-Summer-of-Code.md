@@ -39,7 +39,7 @@ During the initial meet of the Community Bonding Phase, Dr. Akram expressed a ke
 <p align="justify">
 Another concern raised during the phase was to have a Rich Internet Application (RIA) instead of a Qt-based Graphical User Interface (which had been initially proposed). This would help in a better ecosystem for the to-be-built application with great flexibility in design, server-based processing and easy deployment. We zeroed down to considering Python as our default language of choice to help us rewrite the pipeline and consider a <a href="http://flask.pocoo.org">Flask</a>-based server (under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/server">candis.app.server</a> module) and <a href="https://facebook.github.io/react">React</a> (under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client">candis.app.client</a> module) as our front-end framework for the RIA. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently has a dedicated sub-module for the RIA under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app">candis.app</a> Python module.</p>
 
-In short, we were able to transform *from this*
+In short, we were able to transform *from this* (a prototype submitted during the Application Phase)
 
 <div align="center">
   <img src="http://i.imgur.com/ydknVm2.png" alt="candis-GUI" width="512"/>
