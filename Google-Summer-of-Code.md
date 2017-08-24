@@ -2,6 +2,7 @@
   <img src="http://i.imgur.com/mu6FKzO.png" alt="Google Summer of Code Logo"/>
 </div>
 
+### Timeline
 | Year                                | Student                                            | Mentor 
 |-------------------------------------|----------------------------------------------------|-------
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](github.com/achillesrasquinha) | [Dr. Akram Mohammed](github.com/akram-mohammed)
