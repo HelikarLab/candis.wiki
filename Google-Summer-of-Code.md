@@ -9,6 +9,7 @@
 </div>
 
 ##### Table of Contents
-* [Work this summer]()
-* [Future Scope and Work]()
+* [Work this Summer]()
+* [Future Work]()
+* [Acknowledgements]()
 
