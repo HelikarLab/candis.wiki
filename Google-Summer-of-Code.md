@@ -41,8 +41,8 @@ Another concern raised during the phase was to have a Rich Internet Application 
 </p>
 
 ##### Application Structure
-##### IO Manipulators
-[candis](https://github.com/achillesrasquinha/candis) currently encompasses two IO manipulators, namely:
+##### IO Handlers
+[candis](https://github.com/achillesrasquinha/candis) currently encompasses two IO Handlers, namely:
 
 | Object | Purpose
 |--------|------------
@@ -50,5 +50,5 @@ Another concern raised during the phase was to have a Rich Internet Application 
 | [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | Configuring, Initiating, Manipulating and Running the ML Pipeline.
 
 <p align="justify">
-The primary goal of the manipulators were to work flexibly with the RIA as well as the Command Line Interface.
+The primary goal of the IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A `candis.CData` object instance acts as a wrapper around the input data set file that caters especially to Genome Data Files (in this case, AffyMetrix CEL files). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression sets.
 </p>
