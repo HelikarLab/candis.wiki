@@ -3,7 +3,7 @@
 </div>
 
 ### Timeline
-| Year                                | Student                                            | Mentor 
+| Year                                | Student                                            | Mentor(s) 
 |-------------------------------------|----------------------------------------------------|-------
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)
 
@@ -33,7 +33,7 @@ The primary requirement for this summer was to have a neat Graphical User Interf
 ---
 ###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
 <p align="justify">
-During the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover's ARFF parser was as of now incapable of doing this). This limited the degree of freedom for users of the pipeline to build better prediction models which could grasp a better understanding of the data to be inputted into the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets holding any width (<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
+During the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover's ARFF parser was as of now incapable of doing this). This limited the degree of freedom for users of the pipeline to build better prediction models which could acquire a better understanding of the data to be passed through the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets of any number of dimensions/features(<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
 </p>
 
 <p align="justify">
