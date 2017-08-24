@@ -9,12 +9,15 @@
 </div>
 
 ##### Table of Contents
+* [Overview]()
 * [Work this Summer]()
 * [Future Work]()
 * [Acknowledgements]()
 
-##### Work this Summer
+##### Overview
 ---
 
+##### Work this Summer
+---
 ###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
 
