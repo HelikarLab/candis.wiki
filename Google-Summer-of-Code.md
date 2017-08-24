@@ -37,5 +37,5 @@ In the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen r
 </p>
 
 <p align="justify">
-Another concern raised during the phase was to have a Rich Internet Application (RIA) instead of a Qt-based Graphical User Interface (which had been initially proposed). This would help in a better ecosystem for the to-be-built application with great flexibility in design, server-based processing and easy deployment. We then zeroed down to Python as our default language of choice to help us rewrite the entire pipeline and consider a <a href="http://flask.pocoo.org">Flask]</a>-based server for the RIA.
+Another concern raised during the phase was to have a Rich Internet Application (RIA) instead of a Qt-based Graphical User Interface (which had been initially proposed). This would help in a better ecosystem for the to-be-built application with great flexibility in design, server-based processing and easy deployment. We then zeroed down to Python as our default language of choice to help us rewrite the entire pipeline and consider a <a href="http://flask.pocoo.org">Flask</a>-based server for the RIA.
 </p>
