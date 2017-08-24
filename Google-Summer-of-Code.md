@@ -42,7 +42,7 @@ Another concern raised during the phase was to have a Rich Internet Application 
 
 ##### Application Structure
 ##### IO Handlers
-[candis](https://github.com/achillesrasquinha/candis) currently encompasses two IO Handlers, namely:
+[candis](https://github.com/achillesrasquinha/candis) currently comprises of two IO Handlers, namely:
 
 | Object | Extension | Purpose
 |--------|-----------|-------
