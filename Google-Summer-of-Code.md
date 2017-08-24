@@ -5,7 +5,7 @@
 ### Timeline
 | Year                                | Student                                            | Mentor 
 |-------------------------------------|----------------------------------------------------|-------
-| [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](github.com/achillesrasquinha) | [Dr. Akram Mohammed](github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)
+| [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)
 
 #### Google Summer of Code 2017
 ---
