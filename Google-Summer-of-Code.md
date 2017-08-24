@@ -41,13 +41,15 @@ Another concern raised during the phase was to have a Rich Internet Application 
 
 In short, we were able to transform from this:
 
-![http://i.imgur.com/ydknVm2.png](candis-GUI)
+<div align="center">
+  <img src="http://i.imgur.com/ydknVm2.png" alt="candis-GUI" height="512"/>
+</div>
 
 ...to this:
 
-![http://i.imgur.com/MUGGpev.png](candis-RIA)
-
-
+<div align="center">
+  <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" height="512"/>
+</div>
 
 ###### First Phase *(30th May 2017 - 30th June 2017)*
 
