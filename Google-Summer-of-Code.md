@@ -3,11 +3,12 @@
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](github.com/achillesrasquinha) | [Dr. Akram Mohammed](github.com/akram-mohammed)
 
 #### Google Summer of Code 2017
-##### Project Report
 ---
 <div align="right">
   Achilles Rasquinha
 </div>
 
 ##### Table of Contents
+1. [Work this summer]
+*  [Future Scope and Work]
 
