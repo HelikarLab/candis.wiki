@@ -16,6 +16,5 @@
 ##### Work this Summer
 ---
 
-###### Community Bonding Phase
-###### 5th May 2017 - 30th May 2017
+###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
 
