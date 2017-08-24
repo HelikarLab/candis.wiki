@@ -5,7 +5,9 @@
 #### Google Summer of Code 2017
 ##### Project Report
 ---
-> *Achilles Rasquinha*
+<div align="right">
+  Achilles Rasquinha
+</div>
 
 ##### Table of Contents
 
