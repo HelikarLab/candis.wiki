@@ -44,7 +44,7 @@ Another concern raised during the phase was to have a Rich Internet Application 
 ##### IO Manipulators
 [candis](https://github.com/achillesrasquinha/candis) currently encompasses two IO manipulators, namely:
 
-| Object     | Purpose
-|------------|------------
-| `CData`    | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets. |
-| `Pipeline` | Configuring, Initiating, Manipulating and Running the ML Pipeline.           |
+| Object | Purpose
+|--------|------------
+| [`CData`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67) | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets.
+| [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | Configuring, Initiating, Manipulating and Running the ML Pipeline.
