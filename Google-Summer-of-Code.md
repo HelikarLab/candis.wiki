@@ -72,3 +72,6 @@ R down, Perl/Bash to go.
 > Draw the Curtains
 <p align="justify">
 Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewer and editor widget included. I had 4 primary React components namely - <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileEditor.jsx"><code>FileEditor</code></a>, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/DataEditor.jsx"><code>DataEditor</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileViewer.jsx"><code>FileViewer</code></a> implemented wrapped around a multi-purpose <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/Modal.jsx"><code>Modal</code></a> component. We used <a href="http://adazzle.github.io/react-data-grid">react-data-grid</a> as an extension to the above components.
+
+##### Custom Configuration
+Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy.
