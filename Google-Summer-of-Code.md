@@ -26,14 +26,14 @@
 </p>
 
 <p align="justify">
-The primary requirement for this summer was to have a neat Graphical User Interface built on top of CancerDiscover. Unlike many GSoC Projects which includes major contributions to existent projects, GSoC '17 opened way for a complete neatly rewritten OSS project - <a href="https://github.com/achillesrasquinha/candis">candis</a> (a portmanteau of the words <em>cancer</em> and <em>discover</em>), as a major extension to the existent pipeline. 
+The primary requirement for this summer was to have a neat Graphical User Interface built on top of CancerDiscover. Unlike many GSoC Projects which includes major contributions to existent code bases, GSoC '17 opened way for a new neatly rewritten OSS project - <a href="https://github.com/achillesrasquinha/candis">candis</a> (a portmanteau of the words <em>cancer</em> and <em>discover</em>), as a major extension and upgrade to the existent pipeline. 
 </p>
 
 ##### Work this Summer
 ---
 ###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
 <p align="justify">
-In the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover would initially consider only expression set values of gene data along with the labels tagged to each CEL file). This limited the degree of freedom for users of the pipeline to build better prediction models which could grasp a better understanding of the data to be inputted into the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets holding any width (<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
+During the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover would consider values of expression sets of gene data along with the labels tagged to each CEL file only). This limited the degree of freedom for users of the pipeline to build better prediction models which could grasp a better understanding of the data to be inputted into the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets holding any width (<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
 </p>
 
 <p align="justify">
