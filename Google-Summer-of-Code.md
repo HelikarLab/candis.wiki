@@ -49,4 +49,6 @@ Another concern raised during the phase was to have a Rich Internet Application 
 | [`CData`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67) | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets.
 | [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | Configuring, Initiating, Manipulating and Running the ML Pipeline.
 
+<p align="justify">
 The primary goal of the manipulators were to work flexibly with the RIA as well as the Command Line Interface.
+</p>
