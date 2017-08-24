@@ -20,6 +20,10 @@
 <a href="github.com/HelikarLab/CancerDiscover">CancerDiscover</a> is a complete end-to-end Machine Learning Pipeline <em>(from Data Preprocessing to Model Deployment)</em> dedicated for DNA Microarray data analysis and modelling. The toolkit includes an <a href="https://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html">AffyMetrix CEL</a> file to <a href="http://www.cs.waikato.ac.nz/ml/weka/arff.html">ARFF</a> convertor, predefined <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Search</a> and <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Evaluator</a> algorithms for Feature Selection and support for the <a href="https://slurm.schedmd.com">SLURM Workload Manager</a>. While the entire pipeline has been primarily written in Perl, its dependencies included languages like R, Java and a bit of Bash. This made the overall pipeline hard to install and deploy on Windows-based machines.
 </div>
 
+<div align="justify">
+The primary requirement for this summer was to have a neat Graphical User Interface built for CancerDiscover. Unlike many GSoC Projects which includes major contributions, GSoC '17 opened way for a rewritten OSS project - [candis](github.com/achillesrasquinha) as a major extension to the existent pipeline. 
+</div>
+
 ##### Work this Summer
 ---
 ###### Community Bonding Phase *(5th May 2017 - 30th May 2017)*
