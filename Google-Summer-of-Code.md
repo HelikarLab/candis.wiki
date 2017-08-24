@@ -9,6 +9,6 @@
 </div>
 
 ##### Table of Contents
-1. [Work this summer]
-*  [Future Scope and Work]
+1 [Work this summer]()
+* [Future Scope and Work]()
 
