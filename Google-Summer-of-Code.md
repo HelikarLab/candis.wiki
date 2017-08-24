@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="http://imgur.com/mu6FKzO" alt="Google Summer of Code Logo"/>
+  <img src="http://i.imgur.com/mu6FKzO.png" alt="Google Summer of Code Logo"/>
 </div>
 
 | Year                                | Student                                            | Mentor 
