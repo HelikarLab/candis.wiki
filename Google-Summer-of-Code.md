@@ -1,1 +1,2 @@
-#### Google Summer of Code '17
+#### Google Summer of Code 2017
+---
