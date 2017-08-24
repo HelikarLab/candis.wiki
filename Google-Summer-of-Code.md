@@ -40,10 +40,11 @@ During the initial meet of the Community Bonding Phase, Dr. Akram expressed a ke
 Another concern raised during the phase was to have a Rich Internet Application (RIA) instead of a Qt-based Graphical User Interface (which had been initially proposed). This would help in a better ecosystem for the to-be-built application with great flexibility in design, server-based processing and easy deployment. We zeroed down to considering Python as our default language of choice to help us rewrite the pipeline and consider a <a href="http://flask.pocoo.org">Flask</a>-based server for the RIA. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently has a dedicated sub-module for the RIA under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app">candis.app</a> Python module.
 </p>
 
-##### Application Structure
-##### IO Handlers
-> Behind the Curtains
+###### First Phase *(30th May 2017 - 30th June 2017)*
 
+> *"Behind the Curtains"*
+
+##### IO Handlers
 [candis](https://github.com/achillesrasquinha/candis) currently comprises of two IO Handlers, namely:
 
 | Object | Extension | Purpose
@@ -56,4 +57,4 @@ The primary goal of such IO handlers were to work flexibly with the RIA as well 
 
 R down, Perl/Bash to go.
 
-> Draw the Curtains
+> *"Draw the Curtains"*
