@@ -43,6 +43,7 @@ Another concern raised during the phase was to have a Rich Internet Application 
 ##### Application Structure
 ##### IO Manipulators
 [candis](https://github.com/achillesrasquinha/candis) currently encompasses two IO manipulators, namely:
-|------------|---
-| `CData`    | for parsing, viewing, preprocessing, converting and serializing input datasets.
-| `Pipeline` | for configuring, manipulating and running the ML Pipeline.
+| Object     | Purpose
+|------------|------------
+| `CData`    | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets.
+| `Pipeline` | Configuring, Initiating, Manipulating and Running the ML Pipeline.
