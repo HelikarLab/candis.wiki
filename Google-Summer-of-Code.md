@@ -46,5 +46,5 @@ Another concern raised during the phase was to have a Rich Internet Application 
 
 | Object     | Purpose
 |------------|------------
-| `CData`    | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets.
-| `Pipeline` | Configuring, Initiating, Manipulating and Running the ML Pipeline.
+| `CData`    | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets. |
+| `Pipeline` | Configuring, Initiating, Manipulating and Running the ML Pipeline.           |
