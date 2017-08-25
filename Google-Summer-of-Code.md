@@ -75,7 +75,11 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 
 ##### Custom Configuration
 <p align="justify">
-Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> plugin for Python revamps Python's <code>dict</code> object with JavaScript's <code>Object</code>-like interface. I worked on <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href=""><code>Config</code></a> object that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href=""><code>Pipeline</code></a>. A <code>candis.Config</code> object works similar to that of Python's dict, with the exception of it being an n-ary tree-like.
+Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked on <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a>. A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to that of Python's dict, with the exception of it being an n-ary tree-like.
 </p>
 
 > *Each leaf node of the tree holds a configuration value. A leaf node is denoted by an uppercase attribute whereas each internal node is denoted by a capitalized attribute.* - excerpts from the [Documentation](http://candis.readthedocs.io)
+
+<p align="justify">
+This is an inspiration to [CancerDiscover]'s Configuration.txt file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state.
+</p>
