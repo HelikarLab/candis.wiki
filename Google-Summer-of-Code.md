@@ -81,5 +81,5 @@ Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to 
 > *Each leaf node of the tree holds a configuration value. A leaf node is denoted by an uppercase attribute whereas each internal node is denoted by a capitalized attribute.* - excerpts from the [Documentation](http://candis.readthedocs.io)
 
 <p align="justify">
-This is an inspiration to <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state.
+This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state.
 </p>
