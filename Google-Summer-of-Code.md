@@ -73,6 +73,11 @@ R down, Perl/Bash to go.
 <p align="justify">
 Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewer and editor widget included. I had 4 primary React components namely - <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileEditor.jsx"><code>FileEditor</code></a>, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/DataEditor.jsx"><code>DataEditor</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileViewer.jsx"><code>FileViewer</code></a> implemented wrapped around a multi-purpose <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/Modal.jsx"><code>Modal</code></a> component. We used <a href="http://adazzle.github.io/react-data-grid">react-data-grid</a> as an extension to the above components.
 
+###### File Editor
+<a align="center" href="http://www.youtube.com/watch?feature=player_embedded&v=gXmUEx9T2N4" target="_blank">
+<img src="http://img.youtube.com/vi/gXmUEx9T2N4/0.jpg" alt="candis | Creating a CDATA Data File Video" width="512"/>
+</a>
+
 ##### Custom Configuration
 <p align="justify">
 Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked extensively in building <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a> (<a href="https://github.com/achillesrasquinha/candis/commit/df86a898d6df5ab1b629f29aeea5ae6e9a2b9af6">Commit df86a89</a>). A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to the way Python's <code>dict</code> works, with the exception of it being an n-ary tree-like.
