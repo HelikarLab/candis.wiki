@@ -90,6 +90,19 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
   </a>
 </div>
 
+> Curtains, and ReST.
+<div align="justify">
+I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s got the 4 following major routes.
+</div>
+
+| Route             | Purpose 
+|-------------------|---------
+| `/api/data`       | Reading, Writing, Resource Discovery (Fetching Files)
+| `/api/pipeline`   | Running Piplines and Querying Status
+| `/api/preprocess` | Querying currently available Preprocessing methods
+| `/api/featselect` | Querying currently available Feature Selection methods
+| `/api/model`      | Querying currently available learning algorithms
+
 ##### Custom Configuration
 <p align="justify">
 Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked extensively in building <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a> (<a href="https://github.com/achillesrasquinha/candis/commit/df86a898d6df5ab1b629f29aeea5ae6e9a2b9af6">Commit df86a89</a>). A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to the way Python's <code>dict</code> works, with the exception of it being an n-ary tree-like.
