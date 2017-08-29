@@ -132,7 +132,7 @@ This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscove
 ```python
 >>> cdata.toARFF('path/to/filename.arff')
 ```
-or how about configuring and running a pipeline
+or how about reconfiguring and running a pipeline
 ```python
 >>> pipeline = Pipeline(config = { 'preprocess': { 'background_correction': 'rma' }})
 >>> pipeline.run(cdata)
