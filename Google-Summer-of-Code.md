@@ -68,13 +68,15 @@ In short, we were able to transform *from this* (a prototype submitted during th
 | [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | `.cpipe` | Configuring, Initiating, Manipulating and Running the ML Pipeline.
 
 <p align="justify">
-The primary goal of such IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A <code>candis.CData</code> object instance acts as a wrapper around the input data set file that caters to Genome Data Files (in this case, AffyMetrix CEL files) (<b><em>NOTE</b>: Extending this to other file formats are open for contribution</em>). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression set values. There's not much magic here, we're just having a <a href="http://bioconductor.org/packages/release/bioc/html/affy.html">Bioconductor Library - <b>affy</b></a> as a dependency to perform pre-processing on a <code>AffyBatch</code> (a list of CEL files). What helped us make this happen is to use <a href="https://rpy2.readthedocs.io/en/version_2.8.x">rpy2</a> as a dependency which acts as an interface between Python and R, thereby helping <a href="http://github.com/achillesrasquinha/candis">candis</a> to pre-process CEL files (<a href="https://github.com/achillesrasquinha/candis/commit/4ae56214c049b9a8dfe60f72f4c1ab54a783cca8">Commit 4ae5621</a>).</p>
+The primary goal of such IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A <code>candis.CData</code> object instance acts as a wrapper around the input data set file that caters to Genome Data Files (in this case, AffyMetrix CEL files) (<b><em>NOTE</b>: Extending this to other file formats are open for contribution</em>). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression set values. There's not much magic here, we're just having a <a href="http://bioconductor.org/packages/release/bioc/html/affy.html">Bioconductor Library - <b>affy</b></a> as a dependency to perform pre-processing on a <code>AffyBatch</code> (a list of CEL files). What helped us make this happen is to use <a href="https://rpy2.readthedocs.io/en/version_2.8.x">rpy2</a> as a dependency which acts as an interface between Python and R, thereby helping <a href="http://github.com/achillesrasquinha/candis">candis</a> to pre-process CEL files (<a href="https://github.com/achillesrasquinha/candis/commit/4ae56214c049b9a8dfe60f72f4c1ab54a783cca8">Commit 4ae5621</a>).
+</p>
 
 R down, Perl/Bash to go.
 
 > Draw the Curtains
 <p align="justify">
 Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewer and editor widget included. I had 4 primary React components namely - <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileEditor.jsx"><code>FileEditor</code></a>, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/DataEditor.jsx"><code>DataEditor</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileViewer.jsx"><code>FileViewer</code></a> implemented wrapped around a multi-purpose <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/Modal.jsx"><code>Modal</code></a> component. We used <a href="http://adazzle.github.io/react-data-grid">react-data-grid</a> as an extension to the above components.
+</p>
 
 ###### File Editor
 <div align="center">
@@ -91,11 +93,9 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 </div>
 
 > Curtains, and ReST.
-<div align="justify">
+<p align="justify">
 I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes.
-</div>
-
-<br/>
+</p>
 
 | Route             | Purpose 
 |-------------------|---------
@@ -105,13 +105,13 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | `/api/featselect` | Querying currently available Feature Selection methods
 | `/api/model`      | Querying currently available learning algorithms
 
-<div align="justify">
+<p align="justify">
 I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other is to reduce the overall overhead within <code>/api/pipeline</code> (I've witnessed the application tends to unhandle errors, thus leaving a confused client-state. Pipelines require a better thread management and throughput).
-</div>
+</p>
 
-<div align="justify">
+<p align="justify">
 The problem with ReST is that there's no standardized response structure (unlike GraphQL). I wen't ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s response structure is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification.
-</div>
+</p>
 
 ##### Custom Configuration
 <p align="justify">
