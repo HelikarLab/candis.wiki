@@ -14,10 +14,10 @@
 </div>
 
 #### Table of Contents
-* [Overview]()
-* [Work this Summer]()
-* [Future Work]()
-* [Acknowledgements]()
+* [Overview](#overview)
+* [Work this Summer](#work-this-summer)
+* [Future Work](#future-work)
+* [Acknowledgements](#acknowledgements)
 
 #### Overview
 ---
