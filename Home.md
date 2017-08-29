@@ -114,7 +114,7 @@ The problem with ReST is that there's no standardized response structure (unlike
 </p>
 
 <p align="justify">
-Why ReST-driven? Primarily because Machine Learning Pipelines for DNA Microarrays are computationally heavy in terms of both, memory and speed. A server-side execution-based application structure makes <a href="https://github.com/achillesrasquinha/candis">candis</a> easily deployable. Infact, an instance of <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/app.py">candis.app</a> is continously deployed on <a href="http://cancerdiscover.herokuapp.com">Heroku</a>.
+Why ReST-driven? Primarily because Machine Learning Pipelines for DNA Microarrays are computationally heavy in terms of both, memory and speed. A server-side execution-based application structure makes <a href="https://github.com/achillesrasquinha/candis">candis</a> easily deployable. Infact, an instance of <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/app.py">candis.app</a> is continuously been deployed on <a href="http://cancerdiscover.herokuapp.com">Heroku</a>.
 </p>
 
 ##### Custom Configuration
