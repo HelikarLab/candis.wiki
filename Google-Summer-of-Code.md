@@ -56,7 +56,8 @@ In short, we were able to transform *from this* (a prototype submitted during th
 
 ##### First Phase 
 > 30th May 2017 - 30th June 2017
-> *"Behind the Curtains"*
+
+> Behind the Curtains
 
 ##### IO Handlers
 [candis](https://github.com/achillesrasquinha/candis) currently comprises of two IO Handlers, namely:
