@@ -138,6 +138,8 @@ or how about re-configuring and running a pipeline:
 >>> pipeline.run(cdata)
 ```
 
+The same goes for **registering widgets**.
+
 #### Future Work
 <ul>
 <li>
