@@ -84,6 +84,11 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 </div>
 
 ###### File Viewer
+<div align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=pzS5PCovwgo" target="_blank">
+    <img src="http://i.imgur.com/7cAmmLR.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
+  </a>
+</div>
 
 ##### Custom Configuration
 <p align="justify">
