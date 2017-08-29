@@ -92,7 +92,6 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 
 > Curtains, and ReST.
 <div align="justify">
-
 I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes.
 </div>
 
@@ -104,7 +103,9 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | `/api/featselect` | Querying currently available Feature Selection methods
 | `/api/model`      | Querying currently available learning algorithms
 
-I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes `/api`/preprocess`, `/api/featselect` and `/api/model` therefore must incorporate suitable IO-based actions. And the other, reducing the overall overhead within `/api/pipeline`.
+<div align="justify">
+I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other, reducing the overall overhead within <code>/api/pipeline</code>.
+</div>
 
 ##### Custom Configuration
 <p align="justify">
