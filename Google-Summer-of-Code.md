@@ -90,7 +90,8 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
   </a>
 </div>
 
-> "The psychological profiling [of a programmer] is mostly the ability to shift levels of abstraction, from low level to high level. To see something in the small and to see something in the large." - Donald Knuth
+> *"The psychological profiling [of a programmer] is mostly the ability to shift levels of abstraction, from low level to high level. To see something in the small and to see something in the large."*
+>  Donald Knuth
 
 ##### Custom Configuration
 <p align="justify">
