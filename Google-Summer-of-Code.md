@@ -54,9 +54,9 @@ In short, we were able to transform *from this* (a prototype submitted during th
   <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="512"/>
 </div>
 
-##### First Phase *(30th May 2017 - 30th June 2017)*
-
-> Behind the Curtains
+##### First Phase 
+> 30th May 2017 - 30th June 2017
+> *"Behind the Curtains"*
 
 ##### IO Handlers
 [candis](https://github.com/achillesrasquinha/candis) currently comprises of two IO Handlers, namely:
