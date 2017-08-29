@@ -10,7 +10,7 @@
 #### Google Summer of Code 2017
 ---
 <div align="right">
-  Achilles Rasquinha
+  *by Achilles Rasquinha*
 </div>
 
 #### Table of Contents
