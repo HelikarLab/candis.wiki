@@ -5,7 +5,7 @@
 ### Timeline
 | Year                                | Student                                            | Mentor(s) 
 |-------------------------------------|----------------------------------------------------|-------
-| [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)
+| [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Dr. Tomas Helikar](http://helikarlab.org/members.html)
 
 #### Google Summer of Code 2017
 ---
@@ -94,7 +94,7 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 
 > Curtains, and ReST.
 <p align="justify">
-I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes.
+I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes:
 </p>
 
 | Route             | Purpose 
@@ -113,6 +113,10 @@ I believe there's a need for improvement here. One, the pipeline currently runs 
 The problem with ReST is that there's no standardized response structure (unlike GraphQL). I went ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/response.py"><code>Response</code></a> object is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification (<a href="https://github.com/achillesrasquinha/candis/commit/b81fabce04529c317182cb90713b1cb09e9a1824">Commit b81fabc</a>).
 </p>
 
+<p align="justify">
+Why ReST-driven? Primarily because Machine Learning Pipelines for DNA Microarrays are computationally heavy in terms of both, memory and speed. A server-side execution-based application structure makes <a href="https://github.com/achillesrasquinha/candis">candis</a> easily deployable. In fact, an instance of <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/app.py">candis.app</a> is been continuously deployed on <a href="http://cancerdiscover.herokuapp.com">Heroku</a>.
+</p>
+
 ##### Custom Configuration
 <p align="justify">
 Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked extensively in building <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a> (<a href="https://github.com/achillesrasquinha/candis/commit/df86a898d6df5ab1b629f29aeea5ae6e9a2b9af6">Commit df86a89</a>). A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to the way Python's <code>dict</code> works, with the exception of it being an n-ary tree-like.
@@ -124,6 +128,18 @@ Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to 
 This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state. Custom Configuration comes along with a cache manager and thanks to it, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/manager/cache/cache.py#L9"><code>candis.Cache</code></a> can now customize your configuration with values present within your <code>$HOMEPATH/.candis/config.json</code> file (<a href="https://github.com/achillesrasquinha/candis/commit/88fbf331e97a2f22ed8b14c783651ca2548166c4">Commit 88fbf331</a>).
 </p>
 
+<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
+```python
+>>> cdata.toARFF('path/to/filename.arff')
+```
+or how about re-configuring and running a pipeline:
+```python
+>>> pipeline = Pipeline(config = { 'preprocess': { 'background_correction': 'rma' }})
+>>> pipeline.run(cdata)
+```
+
+The same goes for **registering widgets**.
+
 #### Future Work
 <ul>
 <li>
@@ -133,6 +149,11 @@ Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> pars
 <li>
 <div align="justify">
 I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository. I'd kept this aside in order to focus more the RIA. The work (in progress) can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
+</div>
+</li>
+<li>
+<div align="justify">
+I'd like a <code>toDataFrame</code> setter attached to the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67"><code>CData</code></a> object. This would then open an array of opportunities (no pun intendeted) to perform Data Analysis on DNA Microarrays within Python (no wrappers, no dependencies, just pure Python).
 </div>
 </li>
 </ul>
