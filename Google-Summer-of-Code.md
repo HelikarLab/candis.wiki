@@ -44,14 +44,14 @@ Another concern raised during the phase was to have a Rich Internet Application 
 In short, we were able to transform *from this* (a prototype submitted during the Application Phase)
 
 <div align="center">
-  <img src="http://i.imgur.com/ydknVm2.png" alt="candis-GUI" width="512"/>
+  <img src="http://i.imgur.com/ydknVm2.png" alt="candis-GUI" width="100%"/>
 </div>
 
 
 *...to this*
 
 <div align="center">
-  <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="512"/>
+  <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="100%"/>
 </div>
 
 ##### First Phase 
