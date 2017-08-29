@@ -95,6 +95,7 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
 I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes.
 </div>
 
+
 | Route             | Purpose 
 |-------------------|---------
 | `/api/data`       | Reading, Writing, Resource Discovery (Fetching Files)
