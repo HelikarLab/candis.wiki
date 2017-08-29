@@ -90,6 +90,8 @@ Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewe
   </a>
 </div>
 
+> "The psychological profiling [of a programmer] is mostly the ability to shift levels of abstraction, from low level to high level. To see something in the small and to see something in the large." - Donald Knuth
+
 ##### Custom Configuration
 <p align="justify">
 Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked extensively in building <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a> (<a href="https://github.com/achillesrasquinha/candis/commit/df86a898d6df5ab1b629f29aeea5ae6e9a2b9af6">Commit df86a89</a>). A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to the way Python's <code>dict</code> works, with the exception of it being an n-ary tree-like.
