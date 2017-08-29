@@ -109,7 +109,9 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other is to reduce the overall overhead within <code>/api/pipeline</code> (I've witnessed the application tends to unhandle errors, thus leaving a confused client-state. Pipelines require a better thread management and throughput).
 </div>
 
-The problem with ReST is that there's no standardized response structure (GraphQL does). I wen't ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s response structure is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification.
+<div align="justify">
+The problem with ReST is that there's no standardized response structure (unlike GraphQL). I wen't ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s response structure is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification.
+</div>
 
 ##### Custom Configuration
 <p align="justify">
