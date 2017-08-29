@@ -113,7 +113,9 @@ I believe there's a need for improvement here. One, the pipeline currently runs 
 The problem with ReST is that there's no standardized response structure (unlike GraphQL). I went ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/response.py"><code>Response</code></a> object is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification (<a href="https://github.com/achillesrasquinha/candis/commit/b81fabce04529c317182cb90713b1cb09e9a1824">Commit b81fabc</a>).
 </p>
 
-Why ReST-driven? Primarily because Machine Learning Pipelines for DNA Microarray inputs are computationally heavy. A server-side execution-based application structure makes <a href="https://github.com/achillesrasquinha/candis">candis</a> easily deployable.
+<p align="justify">
+Why ReST-driven? Primarily because Machine Learning Pipelines for DNA Microarrays are computationally heavy in terms of both, memory and speed. A server-side execution-based application structure makes <a href="https://github.com/achillesrasquinha/candis">candis</a> easily deployable.
+</p>
 
 ##### Custom Configuration
 <p align="justify">
