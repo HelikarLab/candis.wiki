@@ -110,7 +110,7 @@ I believe there's a need for improvement here. One, the pipeline currently runs 
 </p>
 
 <p align="justify">
-The problem with ReST is that there's no standardized response structure (unlike GraphQL). I went ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s response structure is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification (<a href="https://github.com/achillesrasquinha/candis/commit/b81fabce04529c317182cb90713b1cb09e9a1824">Commit b81fabc</a>).
+The problem with ReST is that there's no standardized response structure (unlike GraphQL). I went ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/response.py"><code>Response</code></a> object is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification (<a href="https://github.com/achillesrasquinha/candis/commit/b81fabce04529c317182cb90713b1cb09e9a1824">Commit b81fabc</a>).
 </p>
 
 ##### Custom Configuration
