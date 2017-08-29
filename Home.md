@@ -128,7 +128,7 @@ Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to 
 This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state. Custom Configuration comes along with a cache manager and thanks to it, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/manager/cache/cache.py#L9"><code>candis.Cache</code></a> can now customize your configuration with values present within your <code>$HOMEPATH/.candis/config.json</code> file (<a href="https://github.com/achillesrasquinha/candis/commit/88fbf331e97a2f22ed8b14c783651ca2548166c4">Commit 88fbf331</a>).
 </p>
 
-<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to ARFF is as easy as:
+<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
 >>> cdata.toARFF('path/to/filename.arff')
 ```
@@ -147,6 +147,11 @@ Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> pars
 <li>
 <div align="justify">
 I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository. I'd kept this aside in order to focus more the RIA. The work (in progress) can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
+</div>
+</li>
+<li>
+<div align="justify">
+I'd like a `toDataFrame` setter attached to the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67"><code>CData</code></a> object. This would then open an array of opportunities (no pun intendeted) to perform Data Analysis on DNA Microarrays within Python (no wrappers, no dependencies, just pure Python).
 </div>
 </li>
 </ul>
