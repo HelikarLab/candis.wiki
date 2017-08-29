@@ -6,7 +6,7 @@
   <img src="http://i.imgur.com/mu6FKzO.png" alt="Google Summer of Code Logo"/>
 </div>
 
-### Timeline
+##### Timeline
 | Year | Student                                            | Mentor(s) | Report
 |------|----------------------------------------------------|-----------|-------
 | 2017 | [Achilles Rasquinha](https://github.com/achillesrasquinha)     | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)   | [Link](https://github.com/achillesrasquinha/candis/wiki/Google-Summer-of-Code#google-summer-of-code-2017)
