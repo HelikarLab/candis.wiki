@@ -104,7 +104,7 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | `/api/featselect` | Querying currently available Feature Selection methods
 | `/api/model`      | Querying currently available learning algorithms
 
-I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process. The routes `/api`/preprocess`, `/api/featselect` and `/api/model` must incorporate suitable IO-based actions too.
+I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes `/api`/preprocess`, `/api/featselect` and `/api/model` therefore must incorporate suitable IO-based actions. And the other, reducing the overall overhead within `/api/pipeline`.
 
 ##### Custom Configuration
 <p align="justify">
