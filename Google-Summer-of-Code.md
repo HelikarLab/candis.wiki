@@ -109,7 +109,7 @@ Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> pars
 </div>
 <li>
 <div align="justify">
-I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository. I kept this aside in order to focus more the RIA. The work (in progress) can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
+I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository. I'd kept this aside in order to focus more the RIA. The work (in progress) can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
 </div>
 </li>
 </ul>
