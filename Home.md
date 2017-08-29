@@ -1,6 +1,5 @@
 ### Table of Contents
-* Documentation
-* Google Summer of Code
+* [Google Summer of Code](#google-summer-of-code)
 
 #### Google Summer of Code
 <div align="center">
