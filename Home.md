@@ -1,12 +1,138 @@
-### Table of Contents
-* [Google Summer of Code](#google-summer-of-code)
-
-#### Google Summer of Code
 <div align="center">
   <img src="http://i.imgur.com/mu6FKzO.png" alt="Google Summer of Code Logo"/>
 </div>
 
-##### Timeline
-| Year | Student                                            | Mentor(s) | Report
-|------|----------------------------------------------------|-----------|-------
-| 2017 | [Achilles Rasquinha](https://github.com/achillesrasquinha)     | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)   | [Link](https://github.com/achillesrasquinha/candis/wiki/Google-Summer-of-Code#google-summer-of-code-2017)
+### Timeline
+| Year                                | Student                                            | Mentor(s) 
+|-------------------------------------|----------------------------------------------------|-------
+| [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://github.com/akram-mohammed), [Dr. Thomas Helikar](http://biochem.unl.edu/tomas-helikar)
+
+#### Google Summer of Code 2017
+---
+<div align="right">
+  <small><em>by <b>Achilles Rasquinha</b></em></small>
+</div>
+
+#### Table of Contents
+* [Overview](#overview)
+* [Work this Summer](#work-this-summer)
+* [Future Work](#future-work)
+* [Acknowledgements](#acknowledgements)
+
+#### Overview
+---
+<p align="justify">
+<a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover</a> is a complete end-to-end Machine Learning Pipeline <em>(from Data Preprocessing to Model Deployment)</em> dedicated for DNA Microarray data analysis and modelling. The toolkit includes an <a href="https://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html">AffyMetrix CEL</a> file to <a href="http://www.cs.waikato.ac.nz/ml/weka/arff.html">ARFF</a> convertor, predefined <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Search</a> and <a href="http://weka.sourceforge.net/doc.dev/weka/attributeSelection/package-summary.html">Evaluator</a> algorithm combinations for Feature Selection and support for the <a href="https://slurm.schedmd.com">SLURM Workload Manager</a>. While the entire pipeline has been primarily written in Perl, its dependencies included languages like R, Java and a bit of Bash. This made the overall pipeline quite heavy in terms of its dependencies thereby making it difficult to have it deployed on machines, especially Windows-based.
+</p>
+
+<p align="justify">
+The primary requirement for this summer was to have a neat Graphical User Interface built on top of CancerDiscover. Unlike many GSoC Projects which includes major contributions to existent code bases, GSoC '17 opened way for a new neatly rewritten OSS project - <a href="https://github.com/achillesrasquinha/candis">candis</a> (a portmanteau of the words <em>cancer</em> and <em>discover</em>), as a major extension and upgrade to the existent pipeline. 
+</p>
+
+#### Work this Summer
+---
+##### Community Bonding Phase
+> 5th May 2017 - 30th May 2017
+
+<p align="justify">
+During the initial meet of the Community Bonding Phase, Dr. Akram expressed a keen requirement to have the pipeline parse for more than just two feature vectors (CancerDiscover's ARFF parser was as of now incapable of doing this). This limited the degree of freedom for users of the pipeline to build better prediction models which could acquire a better understanding of the data to be passed through the pipeline. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently ensures that the pipeline is indeed capable of parsing data sets of any number of dimensions/features (<a href="https://github.com/achillesrasquinha/candis/commit/7304753eeefbd49475469084fb59a4aceb80f02d">Commit 7304753</a>).
+</p>
+
+<p align="justify">
+Another concern raised during the phase was to have a Rich Internet Application (RIA) instead of a Qt-based Graphical User Interface (which had been initially proposed). This would help in a better ecosystem for the to-be-built application with great flexibility in design, server-based processing and easy deployment. We zeroed down to considering Python as our default language of choice to help us rewrite the pipeline and consider a <a href="http://flask.pocoo.org">Flask</a>-based server (under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/server">candis.app.server</a> module) and <a href="https://facebook.github.io/react">React</a> (under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client">candis.app.client</a> module) as our front-end framework for the RIA. <a href="http://github.com/achillesrasquinha/candis">candis</a> currently has a dedicated sub-module for the RIA under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app">candis.app</a> Python module.</p>
+
+In short, we were able to transform *from this* (a prototype submitted during the Application Phase)
+
+<div align="center">
+  <img src="http://i.imgur.com/ydknVm2.png" alt="candis-GUI" width="100%"/>
+</div>
+
+
+*...to this*
+
+<div align="center">
+  <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="100%"/>
+</div>
+
+##### First Phase 
+> 30th May 2017 - 30th June 2017
+
+> Behind the Curtains
+
+##### IO Handlers
+[candis](https://github.com/achillesrasquinha/candis) currently comprises of two IO Handlers, namely:
+
+| Object | Extension | Purpose
+|--------|-----------|-------
+| [`CData`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67)          | `.cdata` | Parsing, Viewing, Pre-processing, Converting and Serializing input datasets.
+| [`Pipeline`](https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27) | `.cpipe` | Configuring, Initiating, Manipulating and Running the ML Pipeline.
+
+<p align="justify">
+The primary goal of such IO handlers were to work flexibly with the RIA as well as the Command Line Interface. A <code>candis.CData</code> object instance acts as a wrapper around the input data set file that caters to Genome Data Files (in this case, AffyMetrix CEL files) (<b><em>NOTE</b>: Extending this to other file formats are open for contribution</em>). Currently, a CData object instance handles Quality Control Checks (Background Correction, Normalization, Phenotype Microarray Correction and Summarization) in order to generate expression set values. There's not much magic here, we're just having a <a href="http://bioconductor.org/packages/release/bioc/html/affy.html">Bioconductor Library - <b>affy</b></a> as a dependency to perform pre-processing on a <code>AffyBatch</code> (a list of CEL files). What helped us make this happen is to use <a href="https://rpy2.readthedocs.io/en/version_2.8.x">rpy2</a> as a dependency which acts as an interface between Python and R, thereby helping <a href="http://github.com/achillesrasquinha/candis">candis</a> to pre-process CEL files (<a href="https://github.com/achillesrasquinha/candis/commit/4ae56214c049b9a8dfe60f72f4c1ab54a783cca8">Commit 4ae5621</a>).
+</p>
+
+R down, Perl/Bash to go.
+
+> Draw the Curtains
+<p align="justify">
+Viewing and Manipulating CDATA files on the RIA required a rich Excel-like viewer and editor widget included. I had 4 primary React components namely - <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileEditor.jsx"><code>FileEditor</code></a>, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/DataEditor.jsx"><code>DataEditor</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/FileViewer.jsx"><code>FileViewer</code></a> implemented wrapped around a multi-purpose <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/Modal.jsx"><code>Modal</code></a> component. We used <a href="http://adazzle.github.io/react-data-grid">react-data-grid</a> as an extension to the above components.
+</p>
+
+###### File Editor
+<div align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=__zaE-Isxbg" target="_blank">
+    <img src="http://i.imgur.com/Zj9ZCAx.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
+  </a>
+</div>
+
+###### File Viewer
+<div align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=pzS5PCovwgo" target="_blank">
+    <img src="http://i.imgur.com/7cAmmLR.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
+  </a>
+</div>
+
+> Curtains, and ReST.
+<p align="justify">
+I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s currently holds the following major routes.
+</p>
+
+| Route             | Purpose 
+|-------------------|---------
+| `/api/data`       | Reading, Writing, Resource Discovery (Fetching Files)
+| `/api/pipeline`   | Running Piplines and Querying Status
+| `/api/preprocess` | Querying currently available Preprocessing methods
+| `/api/featselect` | Querying currently available Feature Selection methods
+| `/api/model`      | Querying currently available learning algorithms
+
+<p align="justify">
+I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other is to reduce the overall overhead within <code>/api/pipeline</code> (I've witnessed the application tends to unhandle errors, thus leaving a confused client-state. Moreover, pipelines surely require better thread management and throughput).
+</p>
+
+<p align="justify">
+The problem with ReST is that there's no standardized response structure (unlike GraphQL). I went ahead and built one instead. <a href="https://github.com/achillesrasquinha/candis">candis</a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/server/response.py"><code>Response</code></a> object is a combination of <a href="http://labs.omniti.com/labs/jsend">JSend</a> and <a href="https://google.github.io/styleguide/jsoncstyleguide.xml">Google JSON Guidelines</a> specification (<a href="https://github.com/achillesrasquinha/candis/commit/b81fabce04529c317182cb90713b1cb09e9a1824">Commit b81fabc</a>).
+</p>
+
+##### Custom Configuration
+<p align="justify">
+Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to one's needs is easy. I like the way the <a href="https://github.com/mewwts/addict"><code>addict</code></a> library revamps Python's <code>dict</code> object with a JavaScript's <code>Object</code>-like interface. I worked extensively in building <a href="https://github.com/achillesrasquinha/candis">candis's</a> <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>Config</code></a> data structure that comprises of configuration parameters for the CLI as well as the RIA, and even the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/pipeline/pipeline.py#L27"><code>Pipeline</code></a> (<a href="https://github.com/achillesrasquinha/candis/commit/df86a898d6df5ab1b629f29aeea5ae6e9a2b9af6">Commit df86a89</a>). A <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/config/config.py#L12"><code>candis.Config</code></a> object works similar to the way Python's <code>dict</code> works, with the exception of it being an n-ary tree-like.
+</p>
+
+> *Each leaf node of the tree holds a configuration value. A leaf node is denoted by an uppercase attribute whereas each internal node is denoted by a capitalized attribute.* - excerpts from the [Documentation](http://candis.readthedocs.io)
+
+<p align="justify">
+This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state. Custom Configuration comes along with a cache manager and thanks to it, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/manager/cache/cache.py#L9"><code>candis.Cache</code></a> can now customize your configuration with values present within your <code>$HOMEPATH/.candis/config.json</code> file (<a href="https://github.com/achillesrasquinha/candis/commit/88fbf331e97a2f22ed8b14c783651ca2548166c4">Commit 88fbf331</a>).
+</p>
+
+#### Future Work
+<ul>
+<li>
+<div align="justify">
+Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> parses AffyMetrix CEL Files alone. Dr. Akram expressed a keen desire to include more DNA Microarray IO handlers into the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/ios">candis.ios</a> module.
+</div>
+<li>
+<div align="justify">
+I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository. I'd kept this aside in order to focus more the RIA. The work (in progress) can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
+</div>
+</li>
+</ul>
