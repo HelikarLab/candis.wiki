@@ -102,4 +102,5 @@ This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscove
 </p>
 
 #### Future Work
-Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> parses AffyMetrix CEL Files alone. Dr. Akram expressed a keen desire to include more DNA Microarray IO handlers into the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/ios">candis.ios</a> module.
+* Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> parses AffyMetrix CEL Files alone. Dr. Akram expressed a keen desire to include more DNA Microarray IO handlers into the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/ios">candis.ios</a> module.
+* I'd initially worked on Querying, Searching and Downloading for datasets from the National Centre for Biotechnology Information (NCBI) repository and kept this aside in order to focus more on working on the RIA. The work can be found under the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/data/entrez">candis.data.entrez</a> module. This acts as an API wrapper to NCBI's extremely powerful server-side API - <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501">Entrez</a>.
