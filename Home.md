@@ -111,7 +111,7 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | `/api/model`      | Querying currently available learning algorithms
 
 <p align="justify">
-I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other is to reduce the overall overhead within <code>/api/pipeline</code> (I've witnessed the application tends to unhandle errors, thus leaving a confused client-state. Moreover, pipelines surely require better thread management and throughput).
+I believe there's a need for improvement here. One, the pipeline currently runs as one single-threaded process; the routes <code>/api/preprocess</code>, <code>/api/featselect</code> and <code>/api/model</code> therefore must incorporate suitable IO-based actions. And the other, is to reduce the overall overhead within <code>/api/pipeline</code> (I've witnessed the application tends to unhandle errors, thus leaving a confused client-state. Moreover, pipelines surely require better thread management and throughput).
 </p>
 
 <p align="justify">
