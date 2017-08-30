@@ -157,7 +157,7 @@ As you can see, the toolbox consists of various instances of a <a href="https://
 </p>
 
 <p align="justify">
-A scope for improvement here would be to create a standardized data response for tools when fetched asynchronously. There should be a neat mapping between both, the Tools and the Pipeline Stages. Currently, there isn't one.
+A scope for improvement here would be to create a standardized data response for tools when fetched asynchronously. There should be a direct mapping between <code>Tool</code> object and Pipeline Stages. Currently, there isn't any.
 </p>
 
 #### Future Work
