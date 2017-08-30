@@ -1,15 +1,17 @@
 ### Table of Contents
+* [Google Summer of Code](#google-summer-of-code)
 
+#### Google Summer of Code
 <div align="center">
   <img src="http://i.imgur.com/mu6FKzO.png" alt="Google Summer of Code Logo"/>
 </div>
 
-### Timeline
-| Year                                | Student                                            | Mentor(s) 
-|-------------------------------------|----------------------------------------------------|-------
+##### Timeline
+| Year                                | Student                                                    | Mentor(s) 
+|-------------------------------------|------------------------------------------------------------|-------
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Dr. Tomas Helikar](http://helikarlab.org/members.html)
 
-#### Google Summer of Code 2017
+##### Google Summer of Code 2017
 ---
 <div align="right">
   <small><em>by <b>Achilles Rasquinha</b></em></small>
