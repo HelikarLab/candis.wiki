@@ -189,17 +189,19 @@ Currently the RIA represents a Pipeline as a sequence of stages. And I believe t
 ```
 
 <p align="justify">
-As one can see, you pass not just Evaluator and Search class names but also a set of desired parameters (<code>options</code>). This however, isn't available on the RIA yet and therefore; is open for contribution. There must be a neat way of passing parameter metadata upfront and values back.
+As one can see, you pass not just the Evaluator and Search class names but also a set of desired parameters (<code>options</code>). This however, isn't available on the RIA yet and therefore; is open for contribution. There must be a neat way of passing parameter metadata upfront and values back.
 </p>
 
 <p align="justify">
-Registering models goes the same way.
+Also, registering models goes the same way:
 </p>
 
 ```python
 >>> random.choice(candis.CONFIG.Pipeline.MODEL)
 {'label': 'k-Nearest Neighbor', 'name': 'lazy.IBk', 'use': False}
 ```
+
+Adding the <code>options</code> parameter would help you tweak models too.
 
 ##### WEKA in Python
 <p align="justify">
