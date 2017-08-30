@@ -134,7 +134,7 @@ This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscove
 </p>
 
 #### High-Level Abstraction
-<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modular, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
+<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
 >>> cdata.toARFF('path/to/filename.arff')
 ```
