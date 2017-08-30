@@ -101,7 +101,7 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | Route             | Purpose 
 |-------------------|---------
 | `/api/data`       | Reading, Writing, Resource Discovery (Fetching Files)
-| `/api/pipeline`   | Running Piplines and Querying Status
+| `/api/pipeline`   | Running Pipelines and Querying Status
 | `/api/preprocess` | Querying currently available Preprocessing methods
 | `/api/featselect` | Querying currently available Feature Selection methods
 | `/api/model`      | Querying currently available learning algorithms
@@ -129,14 +129,21 @@ Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to 
 This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state. Custom Configuration comes along with a cache manager and thanks to it, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/manager/cache/cache.py#L9"><code>candis.Cache</code></a> can now customize your configuration with values present within your <code>$HOMEPATH/.candis/config.json</code> file (<a href="https://github.com/achillesrasquinha/candis/commit/88fbf331e97a2f22ed8b14c783651ca2548166c4">Commit 88fbf331</a>).
 </p>
 
-#### High-Level Abstraction
+##### High-Level Abstraction
+The canonical way of importing candis is as follows:
+```python
+>>> import candis
+```
+That's it! You've got access to pretty much everything <a href="https://github.com/achillesrasquinha/candis">candis</a> has to offer.
+
 <a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
+>>> cdata = candis.CData.load('path/to/filename.cdata')
 >>> cdata.toARFF('path/to/filename.arff')
 ```
 or how about re-configuring and running a pipeline:
 ```python
->>> pipeline = Pipeline(config = { 'preprocess': { 'background_correction': 'rma' }})
+>>> pipeline = candis.Pipeline(config = { 'preprocess': { 'background_correction': 'rma' }})
 >>> pipeline.run(cdata)
 ```
 
@@ -156,6 +163,47 @@ As one can see, the toolbox consists of various instances of a <a href="https://
 A scope for improvement here would be to create a standardized data response for tools when fetched asynchronously. There should be a direct mapping between tools and pipeline stages. As of now, there isn't any.
 </p>
 
+##### Second Phase 
+> 30th June 2017 - 28th July 2017
+
+> Behind the Curtains
+
+<p align="justify">
+Currently the RIA represents a Pipeline as a sequence of stages. And I believe this is open for explorartion; primarily because ML Pipelines can be viewed as Graphs too (which had been my initial intuition and prototype). A data-flow paradigm is infact ideal; but for now, <em>sequences of stages</em>.
+</p>
+
+<p align="justify">
+<a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover</a> uses a pre-defined list of <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/featureSelectionAlgorithms.lookup">Feature Selection algorithm combinations' lookup</a> provided by WEKA</a>. Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> makes it way more robust and "tweakable" by helping you to register alogirithm combinations to-be used within your <code>$HOMEPATH/.candis/config.json</code> file. The current structure is as follows:
+</p>
+
+```python 
+>>> import random
+>>> randomc.choice(candis.CONFIG.Pipeline.FEATURE_SELECTION)
+{'evaluator': {'name': 'CfsSubsetEval'},
+  'search': {'name': 'BestFirst', 'options': ['-D', '1', '-N', '5']},
+  'use': False}
+```
+
+<p align="justify">
+As one can see, you pass not just the Evaluator and Search class names but also a set of desired parameters (<code>options</code>). This however, isn't available on the RIA yet and therefore; is open for contribution. There must be a neat way of passing parameter metadata upfront and values back.
+</p>
+
+<p align="justify">
+Also, registering models goes the same way:
+</p>
+
+```python
+>>> random.choice(candis.CONFIG.Pipeline.MODEL)
+{'label': 'k-Nearest Neighbor', 'name': 'lazy.IBk', 'use': False}
+```
+
+Adding the <code>options</code> parameter would help you tweak models too.
+
+##### WEKA in Python
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis">candis</a> uses <a href="https://github.com/fracpete/python-weka-wrapper">python-weka-wrapper</code></a> (which then uses the <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> library for running and accessing the Java Virtual Machine) to utilize everything (almost) WEKA has to offer. For MacOS + Python3 users, a quick warnings is that <a href="https://github.com/achillesrasquinha/candis">candis</a> uses a bleeding-edge version of <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> (Check out <code>python-javabridge</code>'s <a href="https://github.com/LeeKamentsky/python-javabridge/issues/111">Issue #111</a>).
+</p>
+
 #### Future Work
 <ul>
 <li>
@@ -169,7 +217,7 @@ I'd initially worked on Querying, Searching and Downloading for datasets from th
 </li>
 <li>
 <div align="justify">
-I'd like a <code>toDataFrame</code> setter attached to the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67"><code>CData</code></a> object. This would then open an array of opportunities (no pun intendeted) to perform Data Analysis on DNA Microarrays within Python (no wrappers, no dependencies, just pure Python).
+I'd like a <code>toDataFrame</code> setter attached (which returns a <a href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html">pandas.DataFrame</a>) to the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67"><code>CData</code></a> object. This would then open an array of opportunities (no pun intendeted) to perform Data Analysis on DNA Microarrays within Python (no wrappers, no dependencies, just pure Python).
 </div>
 </li>
 </ul>
