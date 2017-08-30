@@ -133,7 +133,8 @@ Customizing <a href="https://github.com/achillesrasquinha/candis">candis</a> to 
 This is an inspiration from <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover's</a> <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/Configuration.txt">Configuration.txt</a> file that helps users customize pipelines. However in the case of <a href="https://github.com/achillesrasquinha/candis">candis</a>, you customize the entire application's state. Custom Configuration comes along with a cache manager and thanks to it, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/manager/cache/cache.py#L9"><code>candis.Cache</code></a> can now customize your configuration with values present within your <code>$HOMEPATH/.candis/config.json</code> file (<a href="https://github.com/achillesrasquinha/candis/commit/88fbf331e97a2f22ed8b14c783651ca2548166c4">Commit 88fbf331</a>).
 </p>
 
-<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
+#### High-Level Abstraction
+<a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modular, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
 >>> cdata.toARFF('path/to/filename.arff')
 ```
@@ -143,7 +144,9 @@ or how about re-configuring and running a pipeline:
 >>> pipeline.run(cdata)
 ```
 
-The same goes for **registering widgets**.
+The same goes for **registering widgets**. Almost all necessary tools can be accessed from the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client/app/component/widget/toolbox"><code>ToolBox</code></a> component.
+
+As you can see, the toolbox consists of <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/Compartment.jsx"><code>Compartments</code></a> which then consists of <code>Tool</code> widgets. Registering new *compartments* and *tools* can be done within the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/meta/Compartments.jsx"><code>compartments</code></a> metadata object.
 
 #### Future Work
 <ul>
