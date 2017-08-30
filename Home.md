@@ -189,7 +189,21 @@ Currently the RIA represents a Pipeline as a sequence of stages. And I believe t
 ```
 
 <p align="justify">
-As one can see, you pass not just Evaluator and Search class names but also a set of desired parameters (<code>options</code>. This however, isn't available on the RIA yet and therefore; is open for contribution.
+As one can see, you pass not just Evaluator and Search class names but also a set of desired parameters (<code>options</code>). This however, isn't available on the RIA yet and therefore; is open for contribution. There must be a neat way of passing parameter metadata upfront and values back.
+</p>
+
+<p align="justify">
+Registering models goes the same way.
+</p>
+
+```python
+>>> random.choice(candis.CONFIG.Pipeline.MODEL)
+{'label': 'k-Nearest Neighbor', 'name': 'lazy.IBk', 'use': False}
+```
+
+##### WEKA in Python
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis">candis</a> uses <a href="https://github.com/fracpete/python-weka-wrapper">python-weka-wrapper</code></a> (which then uses the <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> library for running and accessing the Java Virtual Machine). For MacOS + Python3 users, a quick note - <a href="https://github.com/achillesrasquinha/candis">candis</a> uses a bleeding-edge version of <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> (Check out <code>python-javabridge</code>'s <a href="https://github.com/LeeKamentsky/python-javabridge/issues/111">Issue #111</a>).
 </p>
 
 #### Future Work
