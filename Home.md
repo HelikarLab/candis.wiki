@@ -167,8 +167,8 @@ As one can see, the toolbox consists of various instances of a <a href="https://
 A scope for improvement here would be to create a standardized data response for tools when fetched asynchronously. There should be a direct mapping between tools and pipeline stages. As of now, there isn't any.
 </p>
 
-##### Second Phase 
-> 30th June 2017 - 28th July 2017
+##### Second and Third Phase 
+> 30th June 2017 - 29th August 2017
 
 > Behind the Curtains
 
@@ -209,6 +209,9 @@ Adding the <code>options</code> parameter would help you tweak models too.
 </p>
 
 > And that's how you script in Python. Perl/Bash out (<a href="https://github.com/achillesrasquinha/candis/commit/da4c8d9c25d64e4052c1c5dcdad02489e3f12d3a">Commit da4c8d9</a>).
+
+> Draw the Curtains
+Like I said, a Graph representation of a Pipeline would have been a better data structure to wrap up our "lego-blocks". However as of now, the application helps you register.
 
 #### Future Work
 <ul>
