@@ -181,7 +181,7 @@ Currently the RIA represents a Pipeline as a sequence of stages. And I believe t
 </p>
 
 ```python 
->>> import random;
+>>> import random
 >>> randomc.choice(candis.CONFIG.Pipeline.FEATURE_SELECTION)
 {'evaluator': {'name': 'CfsSubsetEval'},
   'search': {'name': 'BestFirst', 'options': ['-D', '1', '-N', '5']},
@@ -189,7 +189,7 @@ Currently the RIA represents a Pipeline as a sequence of stages. And I believe t
 ```
 
 <p align="justify">
-As one can see, you pass not just Evaluator and Search class names but also a set of desired parameters (<code>options</code>.
+As one can see, you pass not just Evaluator and Search class names but also a set of desired parameters (<code>options</code>. This however, isn't available on the RIA yet and therefore; is open for contribution.
 </p>
 
 #### Future Work
