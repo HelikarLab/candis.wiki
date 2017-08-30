@@ -179,6 +179,7 @@ Currently the RIA represents a Pipeline as a sequence of stages. And I believe t
 <p align="justify">
 <a href="https://github.com/HelikarLab/CancerDiscover">CancerDiscover</a> uses a pre-defined list of <a href="https://github.com/HelikarLab/CancerDiscover/blob/master/Scripts/featureSelectionAlgorithms.lookup">Feature Selection algorithm combinations' lookup</a> provided by WEKA</a>. Currently, <a href="https://github.com/achillesrasquinha/candis">candis</a> makes it way more robust and "tweakable" by helping you to register alogirithm combinations to-be used within your <code>$HOMEPATH/.candis/config.json</code> file. The current structure is as follows:
 </p>
+
 ```python 
 >>> import random;
 >>> randomc.choice(candis.CONFIG.Pipeline.FEATURE_SELECTION)
