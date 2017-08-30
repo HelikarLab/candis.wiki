@@ -145,7 +145,7 @@ or how about re-configuring and running a pipeline:
 ```
 
 <p align="justify">
-The same goes for <b>registering widgets</b>. Almost all necessary tools (to build the pipeline) can be accessed from the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client/app/component/widget/toolbox"><code>ToolBox</code></a> component.
+The same goes for <b>registering widgets</b>. Almost all necessary tools (to build the pipeline) can be accessed via the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client/app/component/widget/toolbox"><code>ToolBox</code></a> component.
 </p>
 
 <div align="center">
