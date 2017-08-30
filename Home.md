@@ -145,11 +145,11 @@ or how about re-configuring and running a pipeline:
 ```
 
 <p align="justify">
-The same goes for **registering widgets**. Almost all necessary tools can be accessed from the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client/app/component/widget/toolbox"><code>ToolBox</code></a> component.
+The same goes for <b>registering widgets</b>. Almost all necessary tools can be accessed from the <a href="https://github.com/achillesrasquinha/candis/tree/dev/candis/app/client/app/component/widget/toolbox"><code>ToolBox</code></a> component.
 </p>
 
 <p align="justify">
-As you can see, the toolbox consists of various instances of a <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/Compartment.jsx"><code>Compartment</code></a> object which then consists various <code>Tool</code> widgets. Registering new *compartments* and *tools* can be done within the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/meta/Compartments.jsx"><code>compartments</code></a> metadata object. You can even have them registered asynchronously! <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/Compartment.jsx"><code>Compartment</code></a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/ToolBox.jsx#L28"><code>fetcher</code></a> <code>prop</code> will go ahead and build that for you.
+As you can see, the toolbox consists of various instances of a <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/Compartment.jsx"><code>Compartment</code></a> object which then consists various <code>Tool</code> widgets. Registering new <em>compartments</em> and <em>tools</em> can be done within the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/meta/Compartments.jsx"><code>compartments</code></a> metadata object. You can even have them registered asynchronously! <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/Compartment.jsx"><code>Compartment</code></a>'s <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/toolbox/ToolBox.jsx#L28"><code>fetcher</code></a> <code>prop</code> will go ahead and build that for you.
 </p>
 
 #### Future Work
