@@ -105,7 +105,7 @@ I love ReST, and <a href="https://github.com/achillesrasquinha/candis">candis's 
 | Route             | Purpose 
 |-------------------|---------
 | `/api/data`       | Reading, Writing, Resource Discovery (Fetching Files)
-| `/api/pipeline`   | Running Piplines and Querying Status
+| `/api/pipeline`   | Running Pipelines and Querying Status
 | `/api/preprocess` | Querying currently available Preprocessing methods
 | `/api/featselect` | Querying currently available Feature Selection methods
 | `/api/model`      | Querying currently available learning algorithms
