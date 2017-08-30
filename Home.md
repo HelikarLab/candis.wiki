@@ -211,7 +211,9 @@ Adding the <code>options</code> parameter would help you tweak models too.
 > And that's how you script in Python. Perl/Bash out (<a href="https://github.com/achillesrasquinha/candis/commit/da4c8d9c25d64e4052c1c5dcdad02489e3f12d3a">Commit da4c8d9</a>).
 
 > Draw the Curtains
-Like I said, a Graph representation of a Pipeline would have been a better data structure to wrap up our "lego-blocks". However as of now, the application helps you register.
+
+Like I said, a Graph representation of a Pipeline would have been a better data structure to wrap up our "lego-blocks". 
+However as of now, the application helps you register.
 
 #### Future Work
 <ul>
