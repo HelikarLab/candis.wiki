@@ -149,7 +149,7 @@ The same goes for <b>registering widgets</b>. Almost all necessary tools (to bui
 </p>
 
 <div align="center">
-<img src="https://media.giphy.com/media/huV3Vwa1ANxe0/giphy.gif" alt="candis | Toolbox"/>
+<img src="http://i.imgur.com/KBFjZ9o.gifv" alt="candis | Toolbox"/>
 </div>
 
 <p align="justify">
