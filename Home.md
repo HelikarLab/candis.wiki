@@ -138,7 +138,7 @@ The canonical way of importing candis is as follows:
 ```python
 >>> import candis
 ```
-That's it! You've got access to pretty much everything that candis has to offer.
+That's it! You've got access to pretty much everything <a href="https://github.com/achillesrasquinha/candis">candis</a> has to offer.
 
 <a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
