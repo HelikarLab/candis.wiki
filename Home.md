@@ -167,6 +167,13 @@ As one can see, the toolbox consists of various instances of a <a href="https://
 A scope for improvement here would be to create a standardized data response for tools when fetched asynchronously. There should be a direct mapping between tools and pipeline stages. As of now, there isn't any.
 </p>
 
+##### Second Phase 
+> 30th June 2017 - 28th July 2017
+
+#### Building the Pipeline
+> Behind the Curtains
+
+
 #### Future Work
 <ul>
 <li>
