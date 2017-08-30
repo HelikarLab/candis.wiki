@@ -142,7 +142,7 @@ That's it! You've got access to pretty much everything that candis has to offer.
 
 <a href="https://github.com/achillesrasquinha/candis">candis</a> is built with high-abstraction and modularity, which means high-level APIs are a few LOCs away to help you build powerful ML models. For instance, parsing a CData instance to an ARFF is as easy as:
 ```python
->>> cdata = candis.CData.from('path/to/filename.cdata')
+>>> cdata = candis.CData.load('path/to/filename.cdata')
 >>> cdata.toARFF('path/to/filename.arff')
 ```
 or how about re-configuring and running a pipeline:
