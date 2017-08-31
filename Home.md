@@ -212,8 +212,10 @@ Adding the <code>options</code> parameter would help you tweak models too.
 
 > Draw the Curtains
 
+<p align="justify">
 Like I said, a Graph representation of a Pipeline would have been a better data structure to wrap up our "lego-blocks". 
 However as of now, the application helps you register them as sequences of stages. For this, I had the following major React Components - <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/document/DocumentPanel.jsx"><code>DocumentProcessor</code></a>, <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/document/DocumentProcessor.jsx"><code>DocumentPanel</code></a> and <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/app/client/app/component/widget/PipelineEditor.jsx"><code>PipelineEditor</code></a>.
+</p>
 
 #### Future Work
 <ul>
