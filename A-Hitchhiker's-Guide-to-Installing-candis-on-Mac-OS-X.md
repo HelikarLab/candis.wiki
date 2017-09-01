@@ -1,0 +1,48 @@
+> From Zero to Hero
+
+<p align="justify">
+To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+</p>
+
+Open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
+* Install Xcode command-line tools
+```console
+$ xcode-select --install
+```
+When you execute the above command, a pop-up window will appear. Click on **Install** and then accept the terms and conditions (by clicking on **Agree**). Once downloaded and installed, click on **Done**.
+
+* Install [Homebrew](https://brew.sh/) - Mac OS X's package manager. <br/> (Requires [Ruby](https://www.ruby-lang.org/en/downloads/) installed. Ruby comes packaged with most Mac OS X systems. Type `ruby --version` to check whether Ruby is available on your system)
+
+```console
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+* Check whether **Homebrew** has been installed correctly
+```console
+$ brew doctor
+```
+
+You should then see - **Your system is ready to brew!** on your terminal screen.
+
+* Update **Homebrew** and its formulae
+```console
+$ brew update
+```
+
+* Install [git](https://git-scm.com/). (Using Homebrew)
+```console
+$ brew install git
+```
+
+* ...and check if **git** has been correctly installed.
+```console
+$ git --version
+```
+You should then see the version information **only**.
+
+* Clone <a href="candis">candis</a> using git.
+
+### Tested On
+| Name  | Version | By
+|-------|---------|---
+| macOS | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
