@@ -1,6 +1,23 @@
 > From Zero to Hero
 
-A definitive guide to installing [candis](https://github.com/achillesrasquinha/candis) on Mac OS X. Check [here](#tested-on) to see on which versions the following script has been tested. Feel free to revise this page to add your Mac OS X version if you're successful with this script too (*psst*, helps others).
+<div align="justify">
+A definitive guide to installing <a href="https://github.com/achillesrasquinha/candis">candis</a> on Mac OS X. To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+</div>
+
+Open your Terminal and...
+
+* Install Xcode command-line tools (Comes with [`git`](https://git-scm.com) packaged).
+
+* Install [Homebrew](https://brew.sh/) (Requires [Ruby](https://www.ruby-lang.org/en/downloads/) installed. Ruby comes packaged with most Mac OS X systems. Type `ruby -v` to check whether Ruby is available on your system.)
+
+```console
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+* Install [git](https://git-scm.com/)
+```console
+
+```
 
 ### Tested On
 | Name  | Version | By
