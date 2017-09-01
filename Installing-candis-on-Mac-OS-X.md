@@ -5,4 +5,4 @@ A definitive guide to installing [candis](https://github.com/achillesrasquinha/c
 ### Tested On
 | Name  | Version | By
 |-------|---------|---
-| macOS | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), [achillesrasquinha@gmail.com](mailto:achillesrasquinha@gmail.com)
+| macOS | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
