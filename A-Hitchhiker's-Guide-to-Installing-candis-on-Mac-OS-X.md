@@ -9,7 +9,10 @@ Open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
 ```console
 $ xcode-select --install
 ```
-When you execute the above command, a pop-up window will appear. Click on **Install** and then accept the terms and conditions (by clicking on **Agree**). Once downloaded and installed, click on **Done**.
+
+<p align="justify">
+When you execute the above command, a pop-up window will appear. Click on <b>Install</b> and then accept the terms and conditions (by clicking on <b>Agree</b>). Once downloaded and installed, click on <b>Done</b>.
+</p>
 
 * Install [Homebrew](https://brew.sh/) - Mac OS X's package manager. <br/> (Requires [Ruby](https://www.ruby-lang.org/en/downloads/) installed. Ruby comes packaged with most Mac OS X systems. Type `ruby --version` to check whether Ruby is available on your system)
 
