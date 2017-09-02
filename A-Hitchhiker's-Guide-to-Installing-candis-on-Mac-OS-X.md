@@ -50,7 +50,9 @@ $ git clone --recursive https://github.com/achillesrasquinha/candis.git
 This just goes ahead and pulls the source files from the remote git repository.
 
 #### For Production
-[candis](https://github.com/achillesrasquinha/candis.git)'s API (CLI as well as the RIA server) is built using [Python](https://www.python.org) (3.6+); while from *Data Manipulation to Model Deployment* uses Python wrappers for [R](https://www.r-project.org) and [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) (which requires Java).
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
+</p>
 
 * Install Python 3 (Using Homebrew).
 ```console
