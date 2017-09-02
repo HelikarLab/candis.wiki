@@ -25,7 +25,7 @@ $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/inst
 $ brew doctor
 ```
 
-You should then see - **Your system is ready to brew!** on your terminal screen.
+You should then see - **Your system is ready to brew!** on your terminal screen
 
 * Update **Homebrew** and its formulae
 ```console
