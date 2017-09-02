@@ -59,6 +59,19 @@ This just goes ahead and pulls the source files from the remote git repository.
 $ brew install python3
 ```
 
+* Install R (Using Homebrew).
+```console
+$ brew tap homebrew/science
+$ brew install cask
+$ brew cask install xquartz
+$ brew install r
+```
+
+#### For Development
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes precompiled with 
+</p>
+
 ### Tested On
 | Name  | Version | By
 |-------|---------|---
