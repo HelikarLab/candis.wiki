@@ -32,7 +32,7 @@ You should then see - **Your system is ready to brew!** on your terminal screen
 $ brew update
 ```
 
-* Install [git](https://git-scm.com/). (Using Homebrew)
+* Install [git](https://git-scm.com/) (Using Homebrew).
 ```console
 $ brew install git
 ```
