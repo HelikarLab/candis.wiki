@@ -80,7 +80,7 @@ where `path/to/candis` is the absolute path to your candis source directory. Not
 
 #### Dependency Requirements for both, Development and Production
 <p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.)
 </p>
 
 * Install Python 3 (Using Homebrew) <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed)
@@ -106,6 +106,11 @@ $ R --version
 $ brew cask install weka
 ```
 Homebrew Cask automatically handles the required dependencies for you.
+
+* Install Graphviz (Using Homebrew)
+```console
+$ brew install graphviz
+```
 
 ##### Installing R dependencies
 * Run the `R/setup.R` script within the candis source directory as follows:
