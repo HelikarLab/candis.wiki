@@ -59,6 +59,22 @@ This just goes ahead and pulls the source files from the remote git repository.
 $ brew install python3
 ```
 
+* Ensure you're pointing to candis's root directory
+```console
+$ cd candis
+```
+
+##### Creating a Python Virtual Environment
+<p align="justify">
+We recommend you to install candis's Python Dependencies within a <a href="https://virtualenv.pypa.io"><code>virtualenv</code></a> (A <code>virtualenv</code> goes ahead and creates an isolated Python environment for you).
+</p>
+
+* Install and Create a `virtualenv` named **venv**
+```console
+$ pip3 install virtualenv    # Installs a Python Virtual Environment
+$ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv`
+```
+
 * Install R (Using Homebrew).
 ```console
 $ brew tap homebrew/science
@@ -73,21 +89,9 @@ $ brew cask install weka
 ```
 Homebrew Cask automatically handles the required dependencies for you.
 
-##### Creating a Python Virtual Environment
-* Ensure you're pointing to candis's root directory
+* Activate the Virtual Environment named *venv*
 ```console
-$ cd candis
-```
-
-<p align="justify">
-We recommend you to install candis's Python Dependencies within a <a href="https://virtualenv.pypa.io"><code>virtualenv</code></a> (A <code>virtualenv</code> goes ahead and creates an isolated Python environment for you).
-</p>
-
-* Install, Create and Activate a `virtualenv` named **venv**
-```console
-$ pip3 install virtualenv    # Installs a Python Virtual Environment
-$ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv`
-$ source venv/bin/activate   # Goes ahead and activates the same
+$ source venv/bin/activate
 ```
 
 * Now, simply install candis's Python Dependencies (for Production only)
@@ -108,6 +112,11 @@ $ brew install node
 * Install SASS (as a Ruby Gem)
 ```console
 $ gem install sass
+```
+
+* Simply install candis's Python Dependencies (for Production only)
+```console
+(venv) $ pip install -r requirements-dev.txt
 ```
 
 ### Tested On
