@@ -78,7 +78,11 @@ Homebrew Cask automatically handles the required dependencies for you.
 $ cd candis
 ```
 
-* We recommend you to install candis's Python Dependencies within a [`virtualenv`](https://virtualenv.pypa.io) <br/> (A `virtualenv` goes ahead and creates an isolated Python environment for you.)
+<p align="justify">
+We recommend you to install candis's Python Dependencies within a <a href="https://virtualenv.pypa.io"><code>virtualenv</code></a> <br/> (A <code>virtualenv</code> goes ahead and creates an isolated Python environment for you.)
+</p>
+
+* Install, Create and Activate a `virtualenv` named *venv*
 ```console
 $ pip3 install virtualenv
 $ virtualenv venv -p python3
