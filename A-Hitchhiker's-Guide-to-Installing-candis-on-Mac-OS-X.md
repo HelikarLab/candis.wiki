@@ -1,10 +1,14 @@
 > From Zero to Hero
 
 <p align="justify">
+To the best of my knowledge, this will be the only page you'd ever require to install candis right from scratch. This script also believes to be a foolproof setup to have candis onto your system. In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a> 
+<br/>
 <b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
 </p>
 
-Open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
+### Installation
+
+First, open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
 * Install Xcode command-line tools
 ```console
 $ xcode-select --install
