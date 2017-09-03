@@ -49,15 +49,25 @@ $ git clone --recursive https://github.com/achillesrasquinha/candis.git
 ```
 This just goes ahead and pulls the source files from the remote git repository.
 
-#### Requirements for both, Development and Production
-<p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
-</p>
-
 * Ensure you're pointing to candis's root directory
 ```console
 $ cd candis
 ```
+
+##### Adding candis to your Environment Variable
+Add candis to your `$PYTHONPATH` Environment Variable as follows:
+```console
+$ # Add Environment Variable to ~/.bash_profile
+$ echo "export PYTHONPATH=/path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
+$ # Refresh ~/.bash_profile
+$ source ~/.bash_profile                                                 
+```
+where `/path/to/candis` is the absolute path to your candis source directory.
+
+#### Requirements for both, Development and Production
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
+</p>
 
 * Install Python 3 (Using Homebrew). <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed.)
 ```console
@@ -115,16 +125,6 @@ $ brew install node
 ```console
 $ gem install sass
 ```
-
-#### Adding candis to your Environment Variable
-Add candis to your `$PYTHONPATH` Environment Variable as follows:
-```console
-$ # Add Environment Variable to ~/.bash_profile
-$ echo "export PYTHONPATH=/path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
-$ # Refresh ~/.bash_profile
-$ source ~/.bash_profile                                                 
-```
-where `/path/to/candis` is the absolute path to your candis source directory.
 
 ### Tested On
 | Name         | Version | By
