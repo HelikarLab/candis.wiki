@@ -79,6 +79,6 @@ Homebrew Cask automatically handles the required dependencies for you.
 </p>
 
 ### Tested On
-| Name  | Version | By
-|-------|---------|---
-| macOS | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
+| Name         | Version | By
+|--------------|---------|---
+| macOS Sierra | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
