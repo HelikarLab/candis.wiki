@@ -153,7 +153,7 @@ $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment 
 
 * Finally, candis uses [`matplotlib`](https://matplotlib.org) to render neat graphs. Hence, change `matplotlib`'s [backend](http://matplotlib.org/faq/usage_faq.html#what-is-a-backend) to `TkAgg`
 ```console
-(venv) $ echo "backend: TkAgg" >> ~/.matplotlib/matplotlibrc
+$ echo "backend: TkAgg" >> ~/.matplotlib/matplotlibrc
 ```
 
 #### Dependency Requirements for Development
@@ -172,7 +172,7 @@ $ gem install sass
 ```
 
 #### Using Sample Data provided
-candis comes with a candis-res directory that provides you some sample genomic data to start with. Simply:
+[candis](https://github.com/achillesrasquinha/candis) comes with a [candis-res](https://github.com/achillesrasquinha/candis-res) directory that provides you some sample genomic data to start with. Simply:
 ```console
 $ mkdir CRES && cp candis-res/CRES/* CRES
 ```
