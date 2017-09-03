@@ -116,6 +116,14 @@ $ brew install node
 $ gem install sass
 ```
 
+#### Adding candis to your Environment Variable
+Add candis to your `$PYTHONPATH` Environment Variable as follows:
+```console
+$ echo "export $PYTHONPATH=/path/to/candis" >> ~/.bash_profile # Add Environment Variable to ~/.bash_profile
+$ source ~/.bash_profile                                       # Refresh ~/.bash_profile
+```
+where `/path/to/candis` is the absolute path to candis.
+
 ### Tested On
 | Name         | Version | By
 |--------------|---------|---
