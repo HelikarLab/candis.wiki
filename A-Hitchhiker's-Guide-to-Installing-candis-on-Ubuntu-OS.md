@@ -11,7 +11,7 @@ To the best of my knowledge, this will be the only page you'd ever require to in
 
 First, open your Terminal (`Ctrl` + `Alt` + `T`)
 
-* Check for any updates
+* Keep your OS, upto date.
 ```console
 $ # Update, Upgrade, Distribution Upgrade
 $ sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
