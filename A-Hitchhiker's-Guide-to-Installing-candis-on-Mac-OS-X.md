@@ -90,6 +90,11 @@ $ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv
 $ source venv/bin/activate   # Goes ahead and activates the same
 ```
 
+* Now simply, install candis's Python Dependencies (for Production only)
+```console
+(venv) $ pip install -r requirements.txt
+```
+
 #### For Development
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
