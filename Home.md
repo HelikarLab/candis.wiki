@@ -243,6 +243,11 @@ I'd like a <code>toDataFrame</code> setter attached (which returns a <a href="ht
 One thing what lacked this summer was <b>Unit Testing</b> and <b>Documentation</b>. While I'm aware these both go hand-in-hand when it comes to developing software, I didn't happened to prioritise the same. I'm keen to write test cases and documenting the entire project in the future and would like contributions for the same.
 </div>
 </li>
+<li>
+<div align="justify">
+Adding a Continuous Integration Platform (Travis CI seems to be my favourite) is a must.
+</div>
+</li>
 </ul>
 
 #### Acknowledgements
