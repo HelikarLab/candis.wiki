@@ -24,6 +24,40 @@ $ sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 $ sudo apt-get install git
 ```
 
+* ...and check if git has been correctly installed.
+```console
+$ git --version
+```
+You should then see the version information **only**.
+
+#### Fetching candis via `git`
+
+* Clone <a href="https://github.com/achillesrasquinha/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/achillesrasquinha/candis-res">candis-res</a>, a repository with sample genomic data) using git.
+```console
+$ git clone --recursive https://github.com/achillesrasquinha/candis.git
+```
+This just goes ahead and pulls the source files from the remote git repository.
+
+* Ensure you're pointing to candis's root directory
+```console
+$ cd candis
+```
+
+#### Adding candis to your Environment Variable
+Add candis to your `$PYTHONPATH` Environment Variable as follows:
+```console
+$ # Add Environment Variable to ~/.bash_profile
+$ echo "export PYTHONPATH=path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
+$ # Refresh ~/.bash_profile
+$ source ~/.bash_profile                                                 
+```
+where `path/to/candis` is the absolute path to your candis source directory. Note that `$PYTHONPATH` points to candis's Python source directory (`path/to/candis/candis`) and not its root source directory (`path/to/candis`).
+
+#### Dependency Requirements for both, Development and Production
+<p align="justify">
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/achillesrasquinha/candis.git">candis</a> requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.).
+</p>
+
 ### Running the candis Rich Internet Application (RIA)
 Run candis as a module
 ```console
