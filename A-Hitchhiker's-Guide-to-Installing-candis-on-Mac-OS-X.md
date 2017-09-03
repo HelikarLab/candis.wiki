@@ -54,7 +54,7 @@ This just goes ahead and pulls the source files from the remote git repository.
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
 </p>
 
-* Install Python 3 (Using Homebrew).
+* Install Python 3 (Using Homebrew). <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed.)
 ```console
 $ brew install python3
 ```
