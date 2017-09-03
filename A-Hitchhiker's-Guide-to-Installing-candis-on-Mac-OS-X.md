@@ -86,7 +86,7 @@ We recommend you to install candis's Python Dependencies within a <a href="https
 * Install, Create and Activate a `virtualenv` named **venv**
 ```console
 $ pip3 install virtualenv    # Installs a Python Virtual Environment
-$ virtualenv venv -p python3 # Creates a Python Virtual Environment named `venv`
+$ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv`
 $ source venv/bin/activate   # Goes ahead and activates the same
 ```
 
