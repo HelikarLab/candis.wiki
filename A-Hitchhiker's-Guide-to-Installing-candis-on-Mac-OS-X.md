@@ -4,7 +4,7 @@
 To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/achillesrasquinha/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/achillesrasquinha/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a></b>.
 </p>
 <p align="justify">
-<b>WARNING:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+<b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
 </p>
 
 ### Installation
@@ -131,7 +131,7 @@ $ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv
 $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment for you.
 ```
 
-**NOTE:**
+**WARNING:**
 
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis">candis</a> uses <a href="https://github.com/fracpete/python-weka-wrapper">python-weka-wrapper</code></a> (which then uses the <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> library for running and accessing the Java Virtual Machine) to utilize everything (almost) WEKA has to offer. For MacOS + Python3 users, a quick warnings is that <a href="https://github.com/achillesrasquinha/candis">candis</a> uses a bleeding-edge version of <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> (Check out <code>python-javabridge</code>'s <a href="https://github.com/LeeKamentsky/python-javabridge/issues/111">Issue #111</a>).
