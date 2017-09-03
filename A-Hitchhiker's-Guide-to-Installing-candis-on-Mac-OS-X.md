@@ -130,6 +130,7 @@ $ gem install sass
 <p align="justify">
 <b>NOTE:</b> If you're attempting to revise this page after successfully installing and running candis, kindly add the necessary details in the following format only.
 </p>
+
 | Name         | Version | By
 |--------------|---------|---
 | macOS Sierra | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
