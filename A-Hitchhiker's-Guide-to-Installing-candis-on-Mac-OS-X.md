@@ -171,6 +171,12 @@ $ brew install node
 $ gem install sass
 ```
 
+#### Using Sample Data provided
+candis comes with a candis-res directory that provides you some sample genomic data to start with. Simply:
+```console
+$ mkdir CRES && cp candis-res/CRES/* CRES
+```
+
 ### Running the candis Rich Internet Application (RIA)
 Run candis as a module
 ```console
