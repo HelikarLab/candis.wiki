@@ -90,10 +90,10 @@ $ brew install python3
 
 * Install R (Using Homebrew)
 ```console
-$ brew install cask         # Homebrew's "drag-and-drop" alternative
-$ brew cask install xquartz # X Window System
 $ brew tap homebrew/science # Everything Science
-$ brew install r            # Install R using Homebrew Science
+$ brew tap caskroom/cask    # Homebrew's "drag-and-drop" alternative
+$ brew cask install xquartz # X Window System (Using Homebrew Cask)
+$ brew install r            # Install R
 ```
 
 * Check if R is correctly installed
