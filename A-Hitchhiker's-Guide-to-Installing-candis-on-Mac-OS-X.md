@@ -1,7 +1,7 @@
 > From Zero to Hero
 
 <p align="justify">
-To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+<b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
 </p>
 
 Open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
@@ -127,6 +127,9 @@ $ gem install sass
 ```
 
 ### Tested On
+<p align="justify">
+<b>NOTE:</b> If you're attempting to revise this page after successfully installing and running candis, kindly add the necessary details in the following format only.
+</p>
 | Name         | Version | By
 |--------------|---------|---
 | macOS Sierra | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
