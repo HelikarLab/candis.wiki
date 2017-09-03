@@ -152,7 +152,7 @@ Run candis as a module
 ```console
 (venv) $ python -m candis
 ```
-Open your favourite browser, type [localhost:5000](http://localhost:5000) on the address bar and press *Enter (Return)*. You should then see something like this.
+Open your favourite browser, type [localhost:5000](http://localhost:5000) on the address bar and press **Enter (Return)**. You should then see something like this.
 
 <div align="center">
   <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="100%"/>
