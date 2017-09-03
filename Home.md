@@ -238,6 +238,11 @@ I'd initially worked on Querying, Searching and Downloading for datasets from th
 I'd like a <code>toDataFrame</code> setter attached (which returns a <a href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html">pandas.DataFrame</a>) to the <a href="https://github.com/achillesrasquinha/candis/blob/dev/candis/ios/cdata/cdata.py#L67"><code>CData</code></a> object. This would then open an array of opportunities (no pun intendeted) to perform Data Analysis on DNA Microarrays within Python (no wrappers, no dependencies, just pure Python).
 </div>
 </li>
+<li>
+<div align="justify">
+One thing what lacked this summer was <b>Unit Testing</b> and <b>Documentation</b>. While I'm aware these both go hand-in-hand when it comes to developing software, I didn't happened to prioritise the same. I'm keen to write test cases and documenting the entire project in the future and would like contributions for the same.
+</div>
+</li>
 </ul>
 
 #### Acknowledgements
