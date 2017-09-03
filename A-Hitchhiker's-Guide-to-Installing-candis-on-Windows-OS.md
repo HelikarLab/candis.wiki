@@ -1,0 +1,1 @@
+**Contributors Wanted**: Feel free to update this page if you're successful in installing candis on Windows OS.
