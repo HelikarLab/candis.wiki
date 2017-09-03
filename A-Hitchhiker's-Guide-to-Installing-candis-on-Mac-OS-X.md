@@ -50,6 +50,8 @@ $ git --version
 ```
 You should then see the version information **only**.
 
+##### Fetching candis via `git`
+
 * Clone <a href="https://github.com/achillesrasquinha/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/achillesrasquinha/candis-res">candis-res</a>, a repository with sample genomic data) using git.
 ```console
 $ git clone --recursive https://github.com/achillesrasquinha/candis.git
