@@ -82,7 +82,7 @@ $ cd candis
 We recommend you to install candis's Python Dependencies within a <a href="https://virtualenv.pypa.io"><code>virtualenv</code></a> (A <code>virtualenv</code> goes ahead and creates an isolated Python environment for you).
 </p>
 
-* Install, Create and Activate a `virtualenv` named *venv*
+* Install, Create and Activate a `virtualenv` named **venv**
 ```console
 $ pip3 install virtualenv
 $ virtualenv venv -p python3
