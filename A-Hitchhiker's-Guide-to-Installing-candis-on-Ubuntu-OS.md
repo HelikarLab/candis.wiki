@@ -13,7 +13,7 @@ First, open your Terminal (`Ctrl` + `Alt` + `T`)
 
 * Check for any updates
 ```console
-# Update, Upgrade, Distribution Upgrade
+$ # Update, Upgrade, Distribution Upgrade
 $ sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 ```
 
