@@ -75,7 +75,7 @@ Homebrew Cask automatically handles the required dependencies for you.
 
 #### For Development
 <p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes precompiled with 
+<a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes out-of-the-box precompiled JavaScript and CSS files. However if you're interested one yourself, you'd then require [Node.js](https://nodejs.org) and [SASS](http://sass-lang.com) as additional dependencies.
 </p>
 
 ### Tested On
