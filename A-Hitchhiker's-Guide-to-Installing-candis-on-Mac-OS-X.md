@@ -71,6 +71,7 @@ $ brew install r
 ```console
 $ brew cask install weka
 ```
+Homebrew Cask automatically handles the required dependencies for you.
 
 #### For Development
 <p align="justify">
