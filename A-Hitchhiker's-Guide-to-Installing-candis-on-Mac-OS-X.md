@@ -98,7 +98,7 @@ $ brew cask install weka
 Homebrew Cask automatically handles the required dependencies for you.
 
 ##### Installing R dependencies
-* Run the R/setup.R script as follows:
+* Run the `R/setup.R` script as follows:
 ```console
 $ cd R && Rscript setup.R && cd ..
 ```
