@@ -1,5 +1,10 @@
 ### Table of Contents
+* [Installation](#installation)
 * [Google Summer of Code](#google-summer-of-code)
+
+### Installation
+For Mac OS X Systems,
+* [A Hitchhiker's Guide to Installing candis on Mac OS X](https://github.com/achillesrasquinha/candis/wiki/A-Hitchhiker's-Guide-to-Installing-candis-on-Mac-OS-X)
 
 #### Google Summer of Code
 <div align="center">
