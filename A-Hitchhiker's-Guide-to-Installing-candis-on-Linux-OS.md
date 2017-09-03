@@ -18,6 +18,12 @@ $ # Update, Upgrade, Distribution Upgrade
 $ sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 ```
 
+* Install [git](https://git-scm.com)
+##### Debian-based Systems (Ubuntu)
+```console
+$ sudo apt-get install git
+```
+
 ### Running the candis Rich Internet Application (RIA)
 Run candis as a module
 ```console
