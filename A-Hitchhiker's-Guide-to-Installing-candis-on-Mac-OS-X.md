@@ -151,7 +151,7 @@ $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment 
 (venv) $ pip install -r requirements-dev.txt
 ```
 
-* Change `matplotlib`'s [backend](http://matplotlib.org/faq/usage_faq.html#what-is-a-backend) to `TkAgg`
+* Finally, candis uses `matplotlib` to render neat graphs. Hence, change `matplotlib`'s [backend](http://matplotlib.org/faq/usage_faq.html#what-is-a-backend) to `TkAgg`
 ```console
 (venv) $ echo "backend: TkAgg" >> ~/.matplotlib/matplotlibrc
 ```
