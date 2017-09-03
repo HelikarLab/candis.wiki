@@ -157,7 +157,7 @@ $ brew install node
 $ gem install sass
 ```
 
-### Running candis RIA
+### Running the candis Rich Internet Application (RIA)
 Run candis as a module
 ```console
 (venv) $ python -m candis
