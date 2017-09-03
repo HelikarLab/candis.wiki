@@ -97,7 +97,14 @@ $ brew cask install weka
 ```
 Homebrew Cask automatically handles the required dependencies for you.
 
-##### Creating a Python Virtual Environment
+##### Installing R dependencies
+* Run the R/setup.R script as follows:
+```console
+$ cd R && Rscript setup.R && cd ..
+```
+
+##### Installing Python dependencies
+###### Creating a Python Virtual Environment
 <p align="justify">
 We recommend you to install candis's Python Dependencies within a <a href="https://virtualenv.pypa.io"><code>virtualenv</code></a> (A <code>virtualenv</code> goes ahead and creates an isolated Python environment for you).
 </p>
