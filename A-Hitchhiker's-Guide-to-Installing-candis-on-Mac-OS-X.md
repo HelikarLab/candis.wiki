@@ -76,7 +76,7 @@ $ echo "export PYTHONPATH=path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
 $ # Refresh ~/.bash_profile
 $ source ~/.bash_profile                                                 
 ```
-where `path/to/candis` is the absolute path to your candis source directory. Note that you're pointing to candis's Python source directory (`path/to/candis/candis`) and not its root source directory.
+where `path/to/candis` is the absolute path to your candis source directory. Note that `$PYTHONPATH` points to candis's Python source directory (`path/to/candis/candis`) and not its root source directory (`path/to/candis`).
 
 #### Dependency Requirements for both, Development and Production
 <p align="justify">
@@ -90,20 +90,25 @@ $ brew install python3
 
 * Install R (Using Homebrew)
 ```console
-$ brew tap homebrew/science
-$ brew install cask
-$ brew cask install xquartz
-$ brew install r
+$ brew install cask         # Homebrew's "drag-and-drop" alternative
+$ brew cask install xquartz # X Window System
+$ brew tap homebrew/science # Everything Science
+$ brew install r            # Install R using Homebrew Science
 ```
 
-* Install WEKA (Using Homebrew)
+* Check if R is correctly installed
+```console
+$ R --version
+```
+
+* Install WEKA (Using Homebrew Cask)
 ```console
 $ brew cask install weka
 ```
 Homebrew Cask automatically handles the required dependencies for you.
 
 ##### Installing R dependencies
-* Run the `R/setup.R` script as follows:
+* Run the `R/setup.R` script within the candis source directory as follows:
 ```console
 $ cd R && Rscript setup.R && cd ..
 ```
