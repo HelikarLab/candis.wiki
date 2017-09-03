@@ -2,7 +2,7 @@
 * [Installation](#installation)
 * [Google Summer of Code](#google-summer-of-code)
 
-### Installation
+#### Installation
 To install candis right from scratch, check out our exhaustive guides:
 * [A Hitchhiker's Guide to Installing candis on Mac OS X](https://github.com/achillesrasquinha/candis/wiki/A-Hitchhiker's-Guide-to-Installing-candis-on-Mac-OS-X)
 
