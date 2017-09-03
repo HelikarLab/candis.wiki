@@ -73,6 +73,18 @@ $ brew cask install weka
 ```
 Homebrew Cask automatically handles the required dependencies for you.
 
+* Ensure you're pointing to candis's root directory
+```console
+$ cd candis
+```
+
+* We recommend you to install candis's Python Dependencies within a [`virtualenv`](https://virtualenv.pypa.io) <br/> (A `virtualenv` goes ahead and creates an isolated Python environment for you.)
+```console
+$ pip3 install virtualenv
+$ virtualenv venv -p python3
+$ source venv/bin/activate
+```
+
 #### For Development
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
