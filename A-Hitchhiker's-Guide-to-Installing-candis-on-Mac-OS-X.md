@@ -1,10 +1,10 @@
-> From Zero to Hero
+> From Zero to Hero - [Achilles Rasquinha](https://github.com/achillesrasquinha)
 
 <p align="justify">
-To the best of my knowledge, this will be the only page you'd ever require to install candis right from scratch. This script also believes to be a foolproof setup to have candis onto your system. In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a> 
+To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/achillesrasquinha/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/achillesrasquinha/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a></b>.
 </p>
 <p align="justify">
-<b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tested-on">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+<b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
 </p>
 
 ### Installation
@@ -19,7 +19,7 @@ $ xcode-select --install
 When you execute the above command, a pop-up window will appear. Click on <b>Install</b> and then accept the terms and conditions (by clicking on <b>Agree</b>). Once downloaded and installed, click on <b>Done</b>.
 </p>
 
-##### Brewing
+#### Brewing
 
 * Install [Homebrew](https://brew.sh/) - Mac OS X's package manager <br/> (Requires [Ruby](https://www.ruby-lang.org/en/downloads/) installed. To our luck, Ruby comes packaged with most Mac OS X systems)
 > *On OS X El Capitan, Yosemite, Mavericks, and macOS Sierra, Ruby 2.0 is included. OS X Mountain Lion, Lion, and Snow Leopard ship with Ruby 1.8.7* - Ruby Lang [Documentation](https://www.ruby-lang.org/en/documentation/installation/#homebrew)
@@ -42,9 +42,9 @@ You should then see - **Your system is ready to brew!** on your terminal screen
 $ brew update
 ```
 
-##### Git
+#### Git
 
-* Install [git](https://git-scm.com/) (Using Homebrew).
+* Install [git](https://git-scm.com/) (Using Homebrew)
 ```console
 $ brew install git
 ```
@@ -55,7 +55,7 @@ $ git --version
 ```
 You should then see the version information **only**.
 
-##### Fetching candis via `git`
+#### Fetching candis via `git`
 
 * Clone <a href="https://github.com/achillesrasquinha/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/achillesrasquinha/candis-res">candis-res</a>, a repository with sample genomic data) using git.
 ```console
@@ -68,27 +68,27 @@ This just goes ahead and pulls the source files from the remote git repository.
 $ cd candis
 ```
 
-##### Adding candis to your Environment Variable
+#### Adding candis to your Environment Variable
 Add candis to your `$PYTHONPATH` Environment Variable as follows:
 ```console
 $ # Add Environment Variable to ~/.bash_profile
-$ echo "export PYTHONPATH=/path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
+$ echo "export PYTHONPATH=path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
 $ # Refresh ~/.bash_profile
 $ source ~/.bash_profile                                                 
 ```
-where `/path/to/candis` is the absolute path to your candis source directory.
+where `path/to/candis` is the absolute path to your candis source directory. Note that you're pointing to candis's Python source directory (`path/to/candis/candis`) and not its root source directory.
 
-#### Requirements for both, Development and Production
+#### Dependency Requirements for both, Development and Production
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
 </p>
 
-* Install Python 3 (Using Homebrew). <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed.)
+* Install Python 3 (Using Homebrew) <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed)
 ```console
 $ brew install python3
 ```
 
-* Install R (Using Homebrew).
+* Install R (Using Homebrew)
 ```console
 $ brew tap homebrew/science
 $ brew install cask
@@ -96,7 +96,7 @@ $ brew cask install xquartz
 $ brew install r
 ```
 
-* Install WEKA (Using Homebrew).
+* Install WEKA (Using Homebrew)
 ```console
 $ brew cask install weka
 ```
@@ -132,7 +132,7 @@ $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment 
 (venv) $ pip install -r requirements-dev.txt
 ```
 
-#### Requirements for Development
+#### Dependency Requirements for Development
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
 </p>
@@ -147,9 +147,20 @@ $ brew install node
 $ gem install sass
 ```
 
-### Tested On
+### Running candis RIA
+Run candis as a module
+```console
+(venv) $ python -m candis
+```
+Open your favourite browser, type [localhost:5000](http://localhost:5000) on the address bar and press *Enter (Return)*. You should then see something like this.
+
+<div align="center">
+  <img src="http://i.imgur.com/MUGGpev.png" alt="candis-RIA" width="100%"/>
+</div>
+
+### Tried and Tested
 <p align="justify">
-<b>NOTE:</b> If you're attempting to revise this page after successfully installing and running candis, kindly add the necessary details in the following format only.
+<b>NOTE:</b> If you're attempting to revise this page after successfully installing and running candis, kindly add the required details in the following format only.
 </p>
 
 | Name         | Version | By
