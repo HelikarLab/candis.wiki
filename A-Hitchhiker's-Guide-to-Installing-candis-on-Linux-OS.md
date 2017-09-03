@@ -46,10 +46,10 @@ $ cd candis
 #### Adding candis to your Environment Variable
 Add candis to your `$PYTHONPATH` Environment Variable as follows:
 ```console
-$ # Add Environment Variable to ~/.bash_profile
-$ echo "export PYTHONPATH=path/to/candis/candis:$PYTHONPATH" >> ~/.bash_profile
-$ # Refresh ~/.bash_profile
-$ source ~/.bash_profile                                                 
+$ # Add Environment Variable to ~/.bashrc
+$ echo "export PYTHONPATH=path/to/candis/candis:$PYTHONPATH" >> ~/.bashrc
+$ # Refresh ~/.bashrc
+$ source ~/.bashrc                                                 
 ```
 where `path/to/candis` is the absolute path to your candis source directory. Note that `$PYTHONPATH` points to candis's Python source directory (`path/to/candis/candis`) and not its root source directory (`path/to/candis`).
 
