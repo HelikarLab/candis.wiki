@@ -49,7 +49,7 @@ $ git clone --recursive https://github.com/achillesrasquinha/candis.git
 ```
 This just goes ahead and pulls the source files from the remote git repository.
 
-#### For both, Development and Production
+#### Requirements for both, Development and Production
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java).
 </p>
@@ -101,7 +101,7 @@ $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment 
 (venv) $ pip install -r requirements-dev.txt
 ```
 
-#### For Development
+#### Requirements for Development
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
 </p>
