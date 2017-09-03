@@ -90,7 +90,7 @@ $ virtualenv venv -p python3 # Creates  a Python Virtual Environment named `venv
 $ source venv/bin/activate   # Goes ahead and activates the same
 ```
 
-* Now simply, install candis's Python Dependencies (for Production only)
+* Now, simply install candis's Python Dependencies (for Production only)
 ```console
 (venv) $ pip install -r requirements.txt
 ```
