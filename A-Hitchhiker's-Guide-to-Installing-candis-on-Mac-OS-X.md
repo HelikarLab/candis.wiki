@@ -67,6 +67,11 @@ $ brew cask install xquartz
 $ brew install r
 ```
 
+* Install WEKA (Using Homebrew).
+```console
+$ brew cask install weka
+```
+
 #### For Development
 <p align="justify">
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes precompiled with 
