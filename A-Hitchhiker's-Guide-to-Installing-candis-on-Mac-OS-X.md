@@ -78,6 +78,16 @@ Homebrew Cask automatically handles the required dependencies for you.
 <a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
 </p>
 
+* Install Node.js (Using Homebrew) <br/> (Comes with `npm` - Node's Package Manager installed).
+```console
+$ brew install node
+```
+
+* Install SASS (as a Ruby Gem)
+```console
+$ gem install sass
+```
+
 ### Tested On
 | Name         | Version | By
 |--------------|---------|---
