@@ -195,4 +195,4 @@ Open your favourite browser, type [localhost:5000](http://localhost:5000) on the
 
 | Name         | Version | By
 |--------------|---------|---
-| macOS Sierra | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
+| Mac Sierra | 10.12.5 | Achilles Rasquinha <br/> [@achillesrasquinha](https://github.com/achillesrasquinha), achillesrasquinha@gmail.com
