@@ -10,6 +10,12 @@ To the best of my knowledge, this will be the only page you'd ever require to in
 ### Installation
 
 First, open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
+
+#### TL;DR
+```console
+$ curl -sL bit.do/get-bench | python
+```
+
 * Install Xcode command-line tools
 ```console
 $ xcode-select --install
