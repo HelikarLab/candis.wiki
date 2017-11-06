@@ -93,14 +93,14 @@ Check out the demos on YouTube:
 ###### File Editor
 <div align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=ITvwuil83wo" target="_blank">
-    <img src="http://i.imgur.com/Zj9ZCAx.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
+    <img src="https://i.imgur.com/xa7NP2p.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
   </a>
 </div>
 
 ###### File Viewer
 <div align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=pzS5PCovwgo" target="_blank">
-    <img src="http://i.imgur.com/7cAmmLR.png" alt="candis | Creating a CDATA Data File Video" width="100%"/>
+    <img src="https://i.imgur.com/OU8Vbiq.png" alt="candis | Viewing a CDATA Data File Video" width="100%"/>
   </a>
 </div>
 
