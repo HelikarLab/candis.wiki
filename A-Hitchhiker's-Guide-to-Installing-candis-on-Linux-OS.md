@@ -1,7 +1,7 @@
 > From Zero to Hero - [Achilles Rasquinha](https://github.com/achillesrasquinha)
 
 <p align="justify">
-To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/achillesrasquinha/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/achillesrasquinha/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a></b>.
+To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/HelikarLab/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/HelikarLab/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/HelikarLab/candis/issues">here</a></b>.
 </p>
 <p align="justify">
 <b>NOTE:</b> To see if your Linux OS has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
@@ -32,9 +32,9 @@ You should then see the version information **only**.
 
 #### Fetching candis via `git`
 
-* Clone <a href="https://github.com/achillesrasquinha/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/achillesrasquinha/candis-res">candis-res</a>, a repository with sample genomic data) using git.
+* Clone <a href="https://github.com/HelikarLab/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/HelikarLab/candis-res">candis-res</a>, a repository with sample genomic data) using git.
 ```console
-$ git clone --recursive https://github.com/achillesrasquinha/candis.git
+$ git clone --recursive https://github.com/HelikarLab/candis.git
 ```
 This just goes ahead and pulls the source files from the remote git repository.
 
@@ -55,7 +55,7 @@ where `path/to/candis` is the absolute path to your candis source directory. Not
 
 #### Dependency Requirements for both, Development and Production
 <p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/achillesrasquinha/candis.git">candis</a> requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.).
+<a href="https://github.com/HelikarLab/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/HelikarLab/candis.git">candis</a> requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.).
 </p>
 
 ### Running the candis Rich Internet Application (RIA)
