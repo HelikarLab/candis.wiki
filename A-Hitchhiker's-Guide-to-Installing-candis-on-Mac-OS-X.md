@@ -1,7 +1,7 @@
 > From Zero to Hero - [Achilles Rasquinha](https://github.com/achillesrasquinha)
 
 <p align="justify">
-To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/achillesrasquinha/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/achillesrasquinha/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/candis/issues">here</a></b>.
+To the best of my knowledge, this will be the only page you'd ever require to install <a href="https://github.com/HelikarLab/candis">candis</a> right from scratch. This script also believes to be a foolproof setup to have <a href="https://github.com/HelikarLab/candis">candis</a> onto your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/HelikarLab/candis/issues">here</a></b>.
 </p>
 <p align="justify">
 <b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
@@ -63,9 +63,9 @@ You should then see the version information **only**.
 
 #### Fetching candis via `git`
 
-* Clone <a href="https://github.com/achillesrasquinha/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/achillesrasquinha/candis-res">candis-res</a>, a repository with sample genomic data) using git.
+* Clone <a href="https://github.com/HelikarLab/candis">candis</a> (**Optional** - Add the `--recursive` flag to clone <a href="https://github.com/HelikarLab/candis-res">candis-res</a>, a repository with sample genomic data) using git.
 ```console
-$ git clone --recursive https://github.com/achillesrasquinha/candis.git
+$ git clone --recursive https://github.com/HelikarLab/candis.git
 ```
 This just goes ahead and pulls the source files from the remote git repository.
 
@@ -86,7 +86,7 @@ where `path/to/candis` is the absolute path to your candis source directory. Not
 
 #### Dependency Requirements for both, Development and Production
 <p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/achillesrasquinha/candis.git">candis</a> requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.).
+<a href="https://github.com/HelikarLab/candis.git">candis</a>'s API (CLI as well as the RIA server) is built using <a href="https://www.python.org">Python</a> (3.6+); while from <em>Data Manipulation to Model Deployment</em> uses Python wrappers for <a href="https://www.r-project.org">R</a> and <a href="http://www.cs.waikato.ac.nz/ml/weka">WEKA</a> (which requires Java). In addition, <a href="https://github.com/HelikarLab/candis.git">candis</a> requires <a href="http://www.graphviz.org">graphviz</a> installed (to generate Graph Visualisations for models like Decision Trees, etc.).
 </p>
 
 * Install Python 3 (Using Homebrew) <br/> (Comes with [`pip`](https://pip.pypa.io) - Python's Package Manager installed)
@@ -138,7 +138,7 @@ $ source venv/bin/activate   # Goes ahead and activates the Virtual Environment 
 ```
 
 <p align="justify">
-<b>ISSUE:</b> <a href="https://github.com/achillesrasquinha/candis">candis</a> uses <a href="https://github.com/fracpete/python-weka-wrapper">python-weka-wrapper</code></a> (which then uses the <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> library for running and accessing the Java Virtual Machine) to utilize everything (almost) WEKA has to offer. A quick warning is that <a href="https://github.com/achillesrasquinha/candis">candis</a> uses a bleeding-edge version of <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> (Check out <code>python-javabridge</code>'s <a href="https://github.com/LeeKamentsky/python-javabridge/issues/111">Issue #111</a>).
+<b>ISSUE:</b> <a href="https://github.com/HelikarLab/candis">candis</a> uses <a href="https://github.com/fracpete/python-weka-wrapper">python-weka-wrapper</code></a> (which then uses the <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> library for running and accessing the Java Virtual Machine) to utilize everything (almost) WEKA has to offer. A quick warning is that <a href="https://github.com/HelikarLab/candis">candis</a> uses a bleeding-edge version of <a href="https://github.com/LeeKamentsky/python-javabridge/"><code>python-javabridge</code></a> (Check out <code>python-javabridge</code>'s <a href="https://github.com/LeeKamentsky/python-javabridge/issues/111">Issue #111</a>).
 </p>
 
 * First, install `numpy` (a dependency of `python-javabridge`)
@@ -164,7 +164,7 @@ $ echo "backend: TkAgg" >> ~/.matplotlib/matplotlibrc
 
 #### Dependency Requirements for Development
 <p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
+<a href="https://github.com/HelikarLab/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
 </p>
 
 * Install Node.js (Using Homebrew) <br/> (Comes with `npm` - Node's Package Manager installed).
@@ -178,7 +178,7 @@ $ gem install sass
 ```
 
 #### Using Sample Data provided
-[candis](https://github.com/achillesrasquinha/candis) comes with a [candis-res](https://github.com/achillesrasquinha/candis-res) directory that provides you some sample genomic data to start with. Simply:
+[candis](https://github.com/HelikarLab/candis) comes with a [candis-res](https://github.com/HelikarLab/candis-res) directory that provides you some sample genomic data to start with. Simply:
 ```console
 $ mkdir CRES && cp candis-res/CRES/* CRES
 ```
