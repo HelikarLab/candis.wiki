@@ -98,13 +98,14 @@ Check out the demos on YouTube:
 </div>
 
 ###### File Viewer
-<div align="center">
+<p align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=pzS5PCovwgo" target="_blank">
     <img src="https://i.imgur.com/OU8Vbiq.png" alt="candis | Viewing a CDATA Data File Video" width="100%"/>
   </a>
-</div>
+</p>
 
 > Curtains, and ReST.
+
 <p align="justify">
 I love ReST, and <a href="https://github.com/HelikarLab/candis">candis's app</a> is very much ReST-driven. Since our pipeline consists of chunked stages, it's then best to have chunked routes too. <a href="https://github.com/HelikarLab/candis">candis</a>'s currently holds the following major routes:
 </p>
