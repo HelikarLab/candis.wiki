@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Installation](#installation)
+* [[API Reference]]
 * [Google Summer of Code](#google-summer-of-code)
 
 #### Installation
