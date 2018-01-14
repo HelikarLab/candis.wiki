@@ -8,6 +8,7 @@
 
 * [[Home]]
 * [Installation](https://github.com/HelikarLab/candis/wiki#installation)
+* [[API Reference]]
 
 ### Support
 * [GitHub Issues](https://github.com/HelikarLab/candis/issues)
