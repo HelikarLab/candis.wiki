@@ -13,7 +13,7 @@ First, open your Terminal (Finder > Go (Menu Bar) > Utilities > Terminal)
 
 #### TL;DR
 ```console
-$ curl -sL bit.do/get-candis | python
+$ curl -sL git.io/install-candis | python
 ```
 
 * Install Xcode command-line tools
