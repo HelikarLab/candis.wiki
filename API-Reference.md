@@ -3,5 +3,5 @@
 
 #### Architecture Diagram
 <div align="center">
-     <img src="https://raw.githubusercontent.com/HelikarLab/candis/dev/.github/res/architecture.png"/>
+     <img src="https://raw.githubusercontent.com/HelikarLab/candis/develop/.github/res/architecture.png"/>
 </div>
