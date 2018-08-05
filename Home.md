@@ -18,6 +18,7 @@ To install candis right from scratch, check out our exhaustive guides:
 | Year                                | Student                                                    | Mentor(s) 
 |-------------------------------------|------------------------------------------------------------|-------
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Dr. Tomas Helikar](http://helikarlab.org/members.html)
+| [2018](#google-summer-of-code-2018) | [Rupav Jain](https://github.com/rupav)                     | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Achilles Rasquinha](https://github.com/achillesrasquinha)
 
 #### Google Summer of Code 2017
 ---
@@ -257,4 +258,42 @@ Adding a Continuous Integration Platform (Travis CI seems to be my favourite) is
 #### Acknowledgements
 <p align="justify">
 <a href="https://github.com/HelikarLab/candis">candis</a>, although written by me, is a brainchild of Dr. Akram and his team. I can't thank him enough for the immense support he'd provided me throughout the bonding and development phase. He's zealous when it comes to building neat interfaces for the Bioinformatics community (there's a dearth need for the same) and we hope,  <a href="https://github.com/HelikarLab/candis">candis</a> meets these goals. Right from providing domain knowledge to building the end-application, Dr. Akram was there to guide. Without his help and support (resources, guidance and mentorship), <a href="https://github.com/HelikarLab/candis">candis</a> wouldn't end up being cutting-edge. He puts a great amount of faith in his students to achieve the results desired and I thank him immensely for having that faith in me to have this almost production-ready by the end of the programme. I'd also like to thank Dr. Tomas for providing me the <em>green light</em> to build a server-based application and his constructive inputs during the initial stages of development. 
+</p>
+
+#### Google Summer of Code 2018
+---
+<div align="right">
+  <small><em>by <b>Rupav Jain</b></em></small>
+</div>
+
+#### Table of Contents
+* [Candis Phase II](#candis-phase-ii)
+* [Work Done](#work-done)
+* [What I Learned](#what-i-learned)
+* [To Be Done](#to-be-done)
+* [Credits](#credits)
+
+#### Candis phase II
+---
+<p align="justify">
+</p>
+
+#### Work Done
+---
+<p align="justify">
+</p>
+
+#### What I Learned
+---
+<p align="justify">
+</p>
+
+#### To Be Done
+---
+<p align="justify">
+</p>
+
+#### Credits
+---
+<p align="justify">
 </p>
