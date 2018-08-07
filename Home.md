@@ -280,7 +280,25 @@ Adding a Continuous Integration Platform (Travis CI seems to be my favourite) is
 
 #### Work Done
 ---
+##### Community-Bonding Phase
+> 24th April 2018 - 13th May 2018
+
 <p align="justify">
+In this phase, I got to know about Candis by the mentors in more details. Achilles and Akram sir mentioned they wanted Candis production ready by the end of GSoC programme. I was required to implement user authentication, make Candis a database-driven application, and get it deployed on some platform for everyone to use. Candis already had a feature to convert microarray gene expression data in the form of CEL files into an equivalent ARFF file which could then be used to work upon by the [Weka platform](https://www.cs.waikato.ac.nz/ml/weka/) we are using for data analysis and predictive modelling. What needed as mentioned by Achilles was to have a function to convert these ARFF files into pandas data frame which would then open an option to use python directly for the same tasks. This was done in (PR #98)[https://github.com/HelikarLab/candis/pull/98]. Before merging anything in the codebase, I was required to integrate a continuous integration tool, travis with candis. This would ensure that the every commit is added to the codebase. We also needed testing tools to check if the app was working as expected. I chose PyTest for flask testing and Jest for ReactJs testing because it's the same tool used by Facebook (created the ReactJs library), so it already had a good support online if I there was going to be any problem. So, by the end of this phase, I had setup my development environemt and travis with test coverage tools successfully, and also added few test cases using Jest.
+</p>
+
+##### I-Phase: Adding Entrez
+> 14th May 2018 - 13th June 2018
+
+<p align="justify">
+In this phase, I started implementing a feature which could download the CEL files from the NCBI. Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured [get-candis script](https://github.com/HelikarLab/candis/pull/61) which can install candis on a bare linux/MacOS container/machine without any trouble. Added some basic UI features <--------insert images------------>. Refer [#56](https://github.com/HelikarLab/candis/pull/56), [#51](https://github.com/HelikarLab/candis/pull/51) and [52](https://github.com/HelikarLab/candis/pull/52). Completed the Entrez feature in this phase: <--------insert images------------>. In this period, there was a lot of discussion on database-driven application. We agreed on using Postgresql as the database and sqlaclhemy as an ORM.
+</p>
+
+##### II-Phase: Connecting candis to database
+> 14th June 2018 - 13th July 2018
+
+<p align="justify">
+In this phase, I focussed on user authentication, adding database support, making desired tables for each user, making the endpoints private, i.e. user authenticated.
 </p>
 
 #### What I Learned
