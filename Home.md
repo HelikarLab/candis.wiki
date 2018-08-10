@@ -298,8 +298,9 @@ This was the layout/logic used in designing entrez utility in candis...
   <img src="https://i.imgur.com/66LUabV.png" alt="candis-entrez-layout" width="100%"/>
 </div>
 <p align="justify">
-And the UI part for this utility consists of 2 modal pages - A <a>formik</a> form to search data and <a>ReactDataGrid</a> Data Grid for user to select one of the many CEL files available. See the feature in action:
+And the UI part for this utility consists of 2 modal pages - A <a>formik</a> form to search data and <a>ReactDataGrid</a> Data Grid for user to select one of the many CEL files available.
 </p>
+<em>See the entrez feature in action:</em>
 <div align="center">
   <img src="https://i.imgur.com/m7PJAdO.gif" alt="candis-entrez-forms" width="100%"/>
 </div>
@@ -314,7 +315,7 @@ In this period, there was a lot of discussion database-driven application. We ag
 <p align="justify">
 In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a>JWT tokens</a> authentication, instead of session management. Created tables for storing user data, candis pipelines a user creates and the response of each endpoint - error or successful response. With user auth, pipelines only accessible to be the user could be implemented. For this, had to implement one-to-many relationship between `users` and `pipeline` tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) in ReactJS and data validation, I used <a>Formik</a> and <a>Yup</a> respectively.
 </p>
-*User authentication in action...*
+<em>User authentication in action...</em>
 <div align="center">
   <img src="https://i.imgur.com/F9ak4TN.gif" alt="candis-user-auth" width="100%"/>
 </div>
