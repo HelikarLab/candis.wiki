@@ -298,7 +298,7 @@ This was the layout/logic used in designing entrez utility in candis...
   <img src="https://i.imgur.com/66LUabV.png" alt="candis-entrez-layout" width="100%"/>
 </div>
 <p align="justify">
-And the UI part for this utility consists of 2 modal pages - A <a>formik</a> form to search data and <a>ReactDataGrid</a> Data Grid for user to select one of the many CEL files available.
+And the UI part for this utility consists of 2 modal pages - A <a href="https://github.com/jaredpalmer/formik">formik</a> form to search data and <a href="https://github.com/adazzle/react-data-grid">ReactDataGrid</a> Data Grid for user to select one of the many CEL files available.
 </p>
 <em>See the entrez feature in action:</em>
 <div align="center">
@@ -313,7 +313,7 @@ In this period, there was a lot of discussion database-driven application. We ag
 > 14th June 2018 - 13th July 2018
 
 <p align="justify">
-In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a>JWT tokens</a> authentication, instead of session management. Created tables for storing user data, candis pipelines a user creates and the response of each endpoint - error or successful response. With user auth, pipelines only accessible to be the user could be implemented. For this, had to implement one-to-many relationship between `users` and `pipeline` tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) in ReactJS and data validation, I used <a>Formik</a> and <a>Yup</a> respectively.
+In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a ref="https://pyjwt.readthedocs.io/en/latest/">JWT tokens</a> authentication, instead of session management. Created tables for storing user data, candis pipelines a user creates and the response of each endpoint - error or successful response. With user auth, pipelines only accessible to be the user could be implemented. For this, had to implement one-to-many relationship between <code>users</code> and <code>pipeline</code> tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) in ReactJS and data validation, I used <a href="https://github.com/jaredpalmer/formik">Formik</a> and <a href="https://github.com/jquense/yup">Yup</a> respectively.
 </p>
 <em>User authentication in action...</em>
 <div align="center">
@@ -324,7 +324,7 @@ In this phase, I implemented user authentication, adding database support, makin
 > 14th July 2018 - 14th August 2018
 
 <p align="justify">
-In this phase, I tried deploying the application on Digital Ocean droplet. As per Achilles suggestions, I deployed the app with <a>gunicorn</a> as backend server, <a>nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a>systemd</a> script. The deployment was successful on a DigitalOcean droplet.
+In this phase, I tried deploying the application on Digital Ocean droplet. As per Achilles suggestions, I deployed the app with <a href="http://gunicorn.org/">gunicorn</a> as backend server, <a href="https://www.nginx.com/">nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a href="https://en.wikipedia.org/wiki/Systemd">systemd</a> script. The deployment was successful on a DigitalOcean droplet.
 </p>
 
 #### What I Learned
