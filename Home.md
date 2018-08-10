@@ -294,11 +294,18 @@ In this phase, I got to know about Candis by the mentors in more details. Achill
 In this phase, I started implementing a feature which could download the CEL files from the NCBI. Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which can install candis on a bare Linux/MacOS container/machine without any trouble. Added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase: <--------insert images------------>. In this period, there was a lot of discussion on database-driven application. We agreed on using Postgresql as the database and sqlaclhemy as an ORM.
 </p>
 
-##### II-Phase: Connecting candis to database
+##### II-Phase: Connecting Candis to database
 > 14th June 2018 - 13th July 2018
 
 <p align="justify">
-In this phase, I focussed on user authentication, adding database support, making desired tables for each user, making the endpoints private, i.e. user authenticated.
+In this phase, I focussed on user authentication, adding database support, making desired tables for each user, making the endpoints private, i.e. user authenticated. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a>.
+For making forms, I used <a>Formik</a> and <a>Yup</a>.
+</p>
+
+##### Final-Phase: Finishing up!
+> 14th July 2018 - 14th August 2018
+
+<p align="justify">
 </p>
 
 #### What I Learned
