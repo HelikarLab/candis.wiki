@@ -298,6 +298,13 @@ This was the layout/logic used in designing entrez utility in candis...
   <img src="https://i.imgur.com/66LUabV.png" alt="candis-entrez-layout" width="100%"/>
 </div>
 <p align="justify">
+And the UI part for this utility consists of 2 modal pages - A <a>formik</a> form to search data and <a>ReactDataGrid</a> Data Grid for user to select one of the many CEL files available. See the feature in action:
+</p>
+<div align="center">
+  <img src="https://i.imgur.com/m7PJAdO.gif" alt="candis-entrez-forms" width="100%"/>
+</div>
+
+<p align="justify">
 In this period, there was a lot of discussion database-driven application. We agreed upon using Postgresql as the database and sqlaclhemy as an ORM.
 </p>
 
@@ -305,25 +312,23 @@ In this period, there was a lot of discussion database-driven application. We ag
 > 14th June 2018 - 13th July 2018
 
 <p align="justify">
-In this phase, I focussed on user authentication, adding database support, making desired tables for each user, making the endpoints private, i.e. user authenticated. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a>.
-For making forms, I used <a>Formik</a> and <a>Yup</a>.
+In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a>JWT tokens</a> authentication, instead of session management. Created tables for storing user data, candis pipelines a user creates and the response of each endpoint - error or successful response. With user auth, pipelines only accessible to be the user could be implemented. For this, had to implement one-to-many relationship between `users` and `pipeline` tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) in ReactJS and data validation, I used <a>Formik</a> and <a>Yup</a> respectively.
 </p>
-
+*User authentication in action...*
 <div align="center">
-  <img src="https://i.imgur.com/F9ak4TN.gif" alt="candis-entrez-layout" width="100%"/>
+  <img src="https://i.imgur.com/F9ak4TN.gif" alt="candis-user-auth" width="100%"/>
 </div>
 
-<div align="center">
-  <img src="https://i.imgur.com/m7PJAdO.gif" alt="candis-entrez-layout" width="100%"/>
-</div>
-
-##### Final-Phase: Finishing up!
+##### Final-Phase: Finishing up - deploying!
 > 14th July 2018 - 14th August 2018
 
 <p align="justify">
+In this phase, I tried deploying the application on Digital Ocean droplet. As per Achilles suggestions, I deployed the app with <a>gunicorn</a> as backend server, <a>nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a>systemd</a> script. The deployment was successful on a DigitalOcean droplet.
 </p>
 
 #### What I Learned
+> Like everything! 
+
 ---
 <p align="justify">
 </p>
