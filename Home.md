@@ -291,7 +291,14 @@ In this phase, I got to know about Candis by the mentors in more details. Achill
 > 14th May 2018 - 13th June 2018
 
 <p align="justify">
-In this phase, I started implementing a feature which could download the CEL files from the NCBI. Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which can install candis on a bare Linux/MacOS container/machine without any trouble. Added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase: <--------insert images------------>. In this period, there was a lot of discussion on database-driven application. We agreed on using Postgresql as the database and sqlaclhemy as an ORM.
+In this phase, I started implementing a feature which could download the CEL files from the NCBI. Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which can install candis on a bare Linux/MacOS container/machine without any trouble. Added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase.
+This was the layout/logic used in designing entrez utility in candis...
+</p>
+<div align="center">
+  <img src="https://i.imgur.com/66LUabV.png" alt="candis-entrez-layout" width="100%"/>
+</div>
+<p align="justify">
+In this period, there was a lot of discussion database-driven application. We agreed upon using Postgresql as the database and sqlaclhemy as an ORM.
 </p>
 
 ##### II-Phase: Connecting Candis to database
