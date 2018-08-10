@@ -309,6 +309,14 @@ In this phase, I focussed on user authentication, adding database support, makin
 For making forms, I used <a>Formik</a> and <a>Yup</a>.
 </p>
 
+<div align="center">
+  <img src="https://i.imgur.com/F9ak4TN.gif" alt="candis-entrez-layout" width="100%"/>
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/m7PJAdO.gif" alt="candis-entrez-layout" width="100%"/>
+</div>
+
 ##### Final-Phase: Finishing up!
 > 14th July 2018 - 14th August 2018
 
