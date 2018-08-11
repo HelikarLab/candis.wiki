@@ -293,21 +293,21 @@ Following were the major goals to be achieved this summer:
 > 24th April 2018 - 13th May 2018
 
 <p align="justify">
-In this phase, I got to know about Candis by the mentors in more details. Achilles and Akram sir mentioned they wanted Candis production ready by the end of GSoC programme. I was required to implement user authentication, make Candis a database-driven application, and get it deployed on some platform for everyone to use. Candis already had a feature to convert microarray gene expression data in the form of CEL files into an equivalent ARFF file which could then be used to work upon by the <a href="https://github.com/fracpete/python-weka-wrapper3">Weka platform</a>, we are using for data analysis and predictive modelling. What needed as mentioned by Achilles was to have a function to convert these ARFF files into pandas data frame which would then open an option to use python directly for the same Machine Learning tasks using scikit/keras/tensorflow. This was done in <a href="https://github.com/HelikarLab/candis/pull/98"></a>. Before merging anything in the codebase, I was required to integrate a continuous integration tool, 'travis' with candis. This would ensure that every commit is added to the codebase only after a successful travis build. We also needed testing tools to check if the app was working as expected. I chose PyTest for flask testing and Jest for ReactJs testing because it's the same tool used by Facebook (created the ReactJs library), so it already had a good support online if there was going to be any problem. So, by the end of this phase, I had setup my development environemt and travis with test coverage tools successfully, and also added few test cases using Jest.
+In this phase, I got to know more about Candis by the mentors in details. Mr.Achilles and Dr.Akram mentioned they wanted Candis production ready by the end of GSoC programme. I was required to implement user authentication, make Candis a database-driven application, and get it deployed on a platform for everyone to use. Candis already had a feature to convert microarray gene expression data in the form of CEL files into equivalent ARFF files. These ARFF files are used to work upon by the <a href="https://github.com/fracpete/python-weka-wrapper3">Weka platform</a>. This platform is being used for data analysis and predictive modelling. Mr.Achilles wanted me to implement a function to convert these ARFF files into pandas data frame which would then open an option to use python directly for the same Machine Learning tasks using scikit/keras/tensorflow. This was done in <a href="https://github.com/HelikarLab/candis/pull/98">PR #98</a>. Before merging anything in the codebase, I was required to integrate a continuous integration tool - 'travis' with candis. This would ensure that every commit is added to the codebase only after a successful travis build. We also needed testing tools to check if the app was working as expected. I chose PyTest for flask testing and Jest for ReactJs testing. Jest is the same tool used by Facebook (created the ReactJs library), so it already had a good support online. By the end of this phase I had set up my development environment and travis with test coverage tools successfully. I had also added a few test cases using Jest.
 </p>
 
 ##### I-Phase: Adding Entrez
 > 14th May 2018 - 13th June 2018
 
 <p align="justify">
-In this phase, I started implementing a feature which could download the CEL files from the NCBI. Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which can install candis on a bare Linux/MacOS container/machine without any trouble. Added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase.
+In this phase, I started implementing a feature which could download the CEL files from the <a>NCBI</a>. Mr.Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which could install candis on a bare Linux/MacOS container/machine without any trouble. I added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase.
 This was the layout/logic used in designing entrez utility in candis...
 </p>
 <div align="center">
   <img src="https://i.imgur.com/66LUabV.png" alt="candis-entrez-layout" width="100%"/>
 </div>
 <p align="justify">
-And the UI part for this utility consists of 2 modal pages - A <a href="https://github.com/jaredpalmer/formik">formik</a> form to search data and <a href="https://github.com/adazzle/react-data-grid">ReactDataGrid</a> Data Grid for user to select one of the many CEL files available.
+And the UI part for this utility consists of 2 modal pages - A <a href="https://github.com/jaredpalmer/formik">formik</a> form to search data and <a href="https://github.com/adazzle/react-data-grid">ReactDataGrid</a> Data Grid for user to select and download one of the many CEL files available.
 </p>
 <em>See the entrez feature in action:</em>
 <div align="center">
@@ -315,14 +315,14 @@ And the UI part for this utility consists of 2 modal pages - A <a href="https://
 </div>
 
 <p align="justify">
-In this period, there was a lot of discussion database-driven application. We agreed upon using Postgresql as the database and sqlaclhemy as an ORM.
+In this period, there was a lot of discussion on database-driven application. We agreed upon using <a>Postgresql</a> as the database and <a>sqlaclhemy</a> as an ORM.
 </p>
 
 ##### II-Phase: Connecting Candis to database
 > 14th June 2018 - 13th July 2018
 
 <p align="justify">
-In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a ref="https://pyjwt.readthedocs.io/en/latest/">JWT tokens</a> authentication, instead of session management. Created tables for storing user data, candis pipelines a user creates and the response of each endpoint - error or successful response. With user auth, pipelines only accessible to be the user could be implemented. For this, had to implement one-to-many relationship between <code>users</code> and <code>pipeline</code> tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) in ReactJS and data validation, I used <a href="https://github.com/jaredpalmer/formik">Formik</a> and <a href="https://github.com/jquense/yup">Yup</a> respectively.
+In this phase, I implemented user authentication, adding database support, making the endpoints private. For user authentication, I used <a ref="https://pyjwt.readthedocs.io/en/latest/">JWT tokens</a> authentication, instead of session management. I created tables for storing user data, candis pipelines(a user creates) and the response of each endpoint(error or successful response). Advantage of having user authentication is that user can have private pipelines. For this, I had to implement one-to-many relationship between <code>users</code> and <code>pipeline</code> tables. Refer <a href="https://github.com/HelikarLab/candis/pull/121">PR #121</a> for more details. For making forms (without tears 😭) and data validation in ReactJS , I used <a href="https://github.com/jaredpalmer/formik">Formik</a> and <a href="https://github.com/jquense/yup">Yup</a> respectively.
 </p>
 <em>User authentication in action...</em>
 <div align="center">
@@ -333,11 +333,11 @@ In this phase, I implemented user authentication, adding database support, makin
 > 14th July 2018 - 14th August 2018
 
 <p align="justify">
-In this phase, I tried deploying the application on <a href="https://www.digitalocean.com/products/droplets/">DigitalOcean droplet</a>. As per Achilles suggestions, I deployed the app with <a href="http://gunicorn.org/">gunicorn</a> as backend server, <a href="https://www.nginx.com/">nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a href="https://en.wikipedia.org/wiki/Systemd">systemd</a> script. The deployment was successful on a DigitalOcean droplet.
+In this phase, I tried deploying the application on <a href="https://www.digitalocean.com/products/droplets/">DigitalOcean droplet</a>. As per Mr.Achilles suggestions, I deployed the app with <a href="http://gunicorn.org/">gunicorn</a> as backend server, <a href="https://www.nginx.com/">nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a href="https://en.wikipedia.org/wiki/Systemd">systemd</a> script. The deployment was successful on a DigitalOcean droplet.
 </p>
 
 #### What I Learned
-> Like everything! 
+
 
 ---
 <p align="justify">
