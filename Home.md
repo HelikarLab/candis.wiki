@@ -276,7 +276,16 @@ Adding a Continuous Integration Platform (Travis CI seems to be my favourite) is
 #### Candis phase II
 ---
 <p align="justify">
+Following were the major goals to be achieved this summer:
 </p>
+
+- [ ] Include more DNA Microarray IO handlers than just AffyMetrix CEL files.
+- [x] User authentication.
+- [x] Database-driven application.
+- [x] Download CEL files from NCBI using entrez utility.
+- [ ] Documentation
+- [x] Unit Testing - frontend
+- [ ] Unit Testing - backend
 
 #### Work Done
 ---
@@ -324,7 +333,7 @@ In this phase, I implemented user authentication, adding database support, makin
 > 14th July 2018 - 14th August 2018
 
 <p align="justify">
-In this phase, I tried deploying the application on Digital Ocean droplet. As per Achilles suggestions, I deployed the app with <a href="http://gunicorn.org/">gunicorn</a> as backend server, <a href="https://www.nginx.com/">nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a href="https://en.wikipedia.org/wiki/Systemd">systemd</a> script. The deployment was successful on a DigitalOcean droplet.
+In this phase, I tried deploying the application on <a href="https://www.digitalocean.com/products/droplets/">DigitalOcean droplet</a>. As per Achilles suggestions, I deployed the app with <a href="http://gunicorn.org/">gunicorn</a> as backend server, <a href="https://www.nginx.com/">nginx</a> as a reverse proxy backend server - redirecting requests from the client to the gunicorn application. For monitoring and controlling the processes, I used <a href="https://en.wikipedia.org/wiki/Systemd">systemd</a> script. The deployment was successful on a DigitalOcean droplet.
 </p>
 
 #### What I Learned
