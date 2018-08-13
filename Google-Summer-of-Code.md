@@ -6,6 +6,7 @@
 | Year                                | Student                                            | Mentor(s) 
 |-------------------------------------|----------------------------------------------------|-------
 | [2017](#google-summer-of-code-2017) | [Achilles Rasquinha](https://github.com/achillesrasquinha) | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Dr. Tomas Helikar](http://helikarlab.org/members.html)
+| [2018](https://github.com/HelikarLab/candis/wiki/Google-Summer-of-Code-2018) | [Rupav Jain](https://github.com/rupav)                     | [Dr. Akram Mohammed](https://www.linkedin.com/in/akram9), [Achilles Rasquinha](https://github.com/achillesrasquinha)
 
 #### Google Summer of Code 2017
 ---
