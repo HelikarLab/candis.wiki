@@ -337,10 +337,10 @@ In this phase, I tried deploying the application on <a href="https://www.digital
 </p>
 
 #### What I Learned
-
-
+> How to tackle problems, and write quality code!
 ---
 <p align="justify">
+Know more about candis and my experience in the first phase of GSoC'18: <a href="https://rupavjain.wordpress.com/">Wordpress blog</a>. Get Started with testing: <a href="https://medium.com/@rupavjain/jest-react-and-preact-1ae20847ba92">Medium Story.</a>
 </p>
 
 #### To Be Done
