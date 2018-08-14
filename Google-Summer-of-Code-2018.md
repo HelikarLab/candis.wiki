@@ -8,7 +8,7 @@
 * [Candis Phase II](#candis-phase-ii)
 * [Work Done](#work-done)
 * [What I Learned](#what-i-learned)
-* [To Be Done](#to-be-done)
+* [Future Work](#future-work)
 * [Credits](#credits)
 
 #### Candis phase II
@@ -31,14 +31,14 @@ Following were the major goals to be achieved this summer:
 > 24th April 2018 - 13th May 2018
 
 <p align="justify">
-In this phase, I got to know more about Candis by the mentors in details. Mr.Achilles and Dr.Akram mentioned they wanted Candis production ready by the end of GSoC programme. I was required to implement user authentication, make Candis a database-driven application, and get it deployed on a platform for everyone to use. Candis already had a feature to convert microarray gene expression data in the form of CEL files into equivalent ARFF files. These ARFF files are used to work upon by the <a href="https://github.com/fracpete/python-weka-wrapper3">Weka platform</a>. This platform is being used for data analysis and predictive modelling. Mr.Achilles wanted me to implement a function to convert these ARFF files into pandas data frame which would then open an option to use python directly for the same Machine Learning tasks using scikit/keras/tensorflow. This was done in <a href="https://github.com/HelikarLab/candis/pull/98">PR #98</a>. Before merging anything in the codebase, I was required to integrate a continuous integration tool - 'travis' with candis. This would ensure that every commit is added to the codebase only after a successful travis build. We also needed testing tools to check if the app was working as expected. I chose PyTest for flask testing and Jest for ReactJs testing. Jest is the same tool used by Facebook (created the ReactJs library), so it already had a good support online. By the end of this phase I had set up my development environment and travis with test coverage tools successfully. I had also added a few test cases using Jest.
+In this phase, I got to know more about <a href="https://github.com/HelikarLab">candis</a> by the mentors in details. Mr.Achilles and Dr.Akram mentioned they wanted Candis production ready by the end of GSoC programme. I was required to implement user authentication, make Candis a database-driven application, and get it deployed on a platform for everyone to use. Candis already had a feature to convert microarray gene expression data in the form of CEL files into equivalent ARFF files. These ARFF files are used to work upon by the <a href="https://github.com/fracpete/python-weka-wrapper3">Weka platform</a>. This platform is being used for data analysis and predictive modelling. Mr.Achilles wanted me to implement a function to convert these ARFF files into pandas data frame which would then open an option to use python directly for the same Machine Learning tasks using scikit/keras/tensorflow. This was done in <a href="https://github.com/HelikarLab/candis/pull/98">PR #98</a>. Before merging anything in the codebase, I was required to integrate a continuous integration tool - 'travis' with candis. This would ensure that every commit is added to the codebase only after a successful travis build. We also needed testing tools to check if the app was working as expected. I chose PyTest for flask testing and Jest for ReactJs testing. Jest is the same tool used by Facebook (created the ReactJs library), so it already had a good support online. By the end of this phase I had set up my development environment and travis with test coverage tools successfully. I had also added a few test cases using Jest.
 </p>
 
 ##### I-Phase: Adding Entrez
 > 14th May 2018 - 13th June 2018
 
 <p align="justify">
-In this phase, I started implementing a feature which could download the CEL files from the <a>NCBI</a>. Mr.Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which could install candis on a bare Linux/MacOS container/machine without any trouble. I added some basic UI features <--------insert images------------>. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase.
+In this phase, I started implementing a feature which could download the CEL files from the <a>NCBI</a>. Mr.Achilles had already setup entrez module for the same purpose, I was required to enhance and complete this feature. I configured <a href="https://github.com/HelikarLab/candis/pull/61">get-candis script</a> which could install candis on a bare Linux/MacOS container/machine without any trouble. I added some basic UI features - delete stages from a pipeline, delete the whole pipeline, added defaults user settings etc. Refer <a href="https://github.com/HelikarLab/candis/pull/56">#56</a>, <a href="https://github.com/HelikarLab/candis/pull/51">#51</a> and <a href="https://github.com/HelikarLab/candis/pull/52">#52</a>. Completed the Entrez feature in this phase.
 This was the layout/logic used in designing entrez utility in candis...
 </p>
 <div align="center">
@@ -53,7 +53,7 @@ And the UI part for this utility consists of 2 modal pages - A <a href="https://
 </div>
 
 <p align="justify">
-In this period, there was a lot of discussion on database-driven application. We agreed upon using <a>Postgresql</a> as the database and <a>sqlaclhemy</a> as an ORM.
+In this period, there was a lot of discussion on database-driven application. We agreed upon using <a href="https://www.postgresql.org/">PostgreSQL</a> as the database and <a href="https://www.sqlalchemy.org/">sqlaclhemy</a> as an ORM.
 </p>
 
 ##### II-Phase: Connecting Candis to database
@@ -81,10 +81,11 @@ In this phase, I tried deploying the application on <a href="https://www.digital
 Know more about candis and my experience in the first phase of GSoC'18: <a href="https://rupavjain.wordpress.com/">Wordpress blog</a>. Get Started with testing: <a href="https://medium.com/@rupavjain/jest-react-and-preact-1ae20847ba92">Medium Story.</a>
 </p>
 
-#### To Be Done
+#### Future Work
 ---
-<p align="justify">
-</p>
+* Documentation and making test cases for backend still needs to be done.
+* Currently, candis parses AffyMetrix CEL Files alone. More DNA Microarray IO handlers need to be implemented.
+* We have a function to convert ARFF data into <a href="https://pandas.pydata.org/">pandas</a> <a href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html">dataframe</a>. This data can then be used in Machine Learning python libraries directly for the same purpose Weka is currently being used for. This way we can avoid using JVM, python-weka-wrapper and python-javabridge in candis.
 
 #### Credits
 ---
