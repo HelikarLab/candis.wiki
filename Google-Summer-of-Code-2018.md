@@ -85,7 +85,7 @@ Know more about candis and my experience in the first phase of GSoC'18: <a href=
 ---
 * Documentation and making test cases for backend still needs to be done.
 * Currently, candis parses AffyMetrix CEL Files alone. More DNA Microarray IO handlers need to be implemented.
-* We have a function to convert ARFF data into <a href="https://pandas.pydata.org/">pandas</a> <a href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html">dataframe</a>. This data can then be used in Machine Learning python libraries directly for the same purpose Weka is currently being used for. This way we can avoid using JVM, python-weka-wrapper and python-javabridge in candis.
+* We have a function to convert ARFF data into <a href="https://pandas.pydata.org/">pandas</a> <a href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html">dataframe</a>. Weka is currently being used for data analysis and predictive modelling of DNA microarrays. But, now with pandas dataframe, we can implement the same using python Machine Learning libraries like <a href="http://scikit-learn.org/">scikit</a>. This way we can avoid using JVM, python-weka-wrapper and python-javabridge in candis.
 
 #### Credits
 ---
